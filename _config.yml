@@ -1,0 +1,19 @@
+# GitHub Pages: keep working files off the public site.
+exclude:
+  - CLAUDE.md
+  - TODO_VERIFICATION.md
+  - build.js
+  - package.json
+  - package-lock.json
+  - tailwind.config.js
+  - node_modules
+  - content
+  - data
+  - dist
+  - docs
+  - partials
+  - queue
+  - tools/b2b
+  - tools/article-template.html
+  - tools/*.js
+  - tools/*.py

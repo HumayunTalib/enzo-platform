@@ -3,11 +3,11 @@ const fs = require('fs');
 const SITE = 'https://enzolhr.com';
 const ORG = { '@type': 'Organization', '@id': SITE + '/#organization', name: 'ENZO Textiles', url: SITE + '/' };
 const CSP = (fs.readFileSync('about.html', 'utf8').match(/Content-Security-Policy" content="([^"]*)"/) || [])[1];
-const CSS_V = 14;
+const CSS_V = 15;
 const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const attr = esc;
-const VERIFY = '<span class="b2-verify">[VERIFY SPEC]</span>';
-const VERIFY_X = t => '<span class="b2-verify">[VERIFY SPEC]</span>' + (t ? ' <span class="small">' + t + '</span>' : '');
+const VERIFY = '<span class="b2-verify">confirmed in your quotation</span>';
+const VERIFY_X = t => '<span class="b2-verify">confirmed in your quotation</span>' + (t ? ' <span class="small">' + t + '</span>' : '');
 
 function depthOf(p) { return p.replace(/\/$/, '').split('/').filter(Boolean).length; }
 function baseOf(p) { return '../'.repeat(depthOf(p)); }

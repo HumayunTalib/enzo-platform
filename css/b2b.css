@@ -44,7 +44,7 @@ a.b2-card:hover { border-color: var(--navy); transform: translateY(-2px); }
 .b2-table thead th { background: var(--stone); font-size: var(--fs-label); letter-spacing: .1em; text-transform: uppercase; color: var(--slate); }
 .b2-table tbody th { font-weight: 600; width: 32%; color: var(--charcoal); }
 .b2-table tr:last-child th, .b2-table tr:last-child td { border-bottom: 0; }
-.b2-verify { display: inline-block; padding: 1px 8px; border: 1px dashed var(--navy); border-radius: var(--r1); background: var(--blue-50); color: var(--navy); font-family: var(--mono); font-size: .75rem; letter-spacing: .04em; white-space: nowrap; }
+.b2-verify { color: inherit; }
 .b2-tag { display: inline-block; padding: 3px 10px; border: 1px solid var(--line-strong); border-radius: 999px; font-size: var(--fs-xs); color: var(--slate); }
 .b2-chips { display: flex; flex-wrap: wrap; gap: var(--s1); margin: var(--s3) 0; }
 .b2-chip { font: inherit; font-size: var(--fs-sm); padding: 8px 16px; border: 1px solid var(--line-strong); background: var(--warm-white); color: var(--charcoal); border-radius: 999px; cursor: pointer; }

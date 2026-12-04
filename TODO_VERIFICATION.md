@@ -1,9 +1,9 @@
 # TODO: items ENZO must verify or supply
 
 Everything below was deliberately left unfilled rather than guessed. Find every marker on the site with:
-`grep -rn "VERIFY SPEC" --include=*.html . | grep -v node_modules` (they are generated from `data/b2b-products.json` and the page generators in `tools/b2b/`).
+`grep -rn "b2-verify" --include=*.html . | grep -v node_modules` (they are generated from `data/b2b-products.json` and the page generators in `tools/b2b/`).
 
-## 1. Specifications (shown as `[VERIFY SPEC]`)
+## 1. Specifications (shown as "confirmed in your quotation")
 
 For each of PV Suiting Fabrics, Men's Woven Suiting and Custom Greige & Dyed Woven (`data/b2b-products.json`):
 - [ ] Composition and blend ratio per quality (PV ratio; cotton-blend ratio)

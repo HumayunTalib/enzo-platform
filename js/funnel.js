@@ -28,7 +28,7 @@
           if (dl) {
             st.innerHTML = 'Thank you. <a href="' + dl + '" download style="color:#fff;text-decoration:underline;font-weight:600">Download the specification sheet (PDF)</a>';
             st.className = 'fn-status ok';
-          } else { say('Thank you. We will reply to your email within one business day.', true); }
+          } else { say('Thank you. We will reply to your email.', true); }
         })
         .catch(function () { say('Could not reach the server. Please check your connection or email info@enzolhr.com.', false); })
         .then(function () { btn.disabled = false; btn.textContent = label; });

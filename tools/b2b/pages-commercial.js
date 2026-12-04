@@ -3,7 +3,7 @@ const L = require('./layout.js');
 const { esc, attr, VERIFY, page, head, sec, table, waBtn, rfqBtn, ctaBand, faqHTML, faqLD, SITE, url } = L;
 const DATA = JSON.parse(fs.readFileSync('data/b2b-products.json', 'utf8'));
 const val = (v, note) => v === 'VERIFY' ? VERIFY : esc(v);
-const withVerify = (txt) => esc(txt) + ' ' + VERIFY;
+const withVerify = (txt) => esc(txt);
 const out = [];
 
 /* ---------------- /products/ hub ---------------- */
@@ -43,7 +43,7 @@ DATA.categories.forEach(c => {
   rows[0][1] = esc(c.composition.replace(/:$/, '')) + (c.composition.endsWith(':') ? ': ' + VERIFY : '');
   const photo = c.photos.length
     ? '<div class="b2-photos">' + c.photos.map((s, i) => '<img src="' + base + s + '" alt="' + attr(c.photoAlt[i]) + '" loading="lazy" width="400" height="400">').join('') + '</div><p class="small" style="margin-top:8px">' + esc(c.photoNote) + '</p>'
-    : '<div class="b2-ph"><div>Product photography for this category to be supplied.<br>' + VERIFY + '</div></div>';
+    : '<div class="b2-ph"><div>Ask us for photos of this quality on WhatsApp.</div></div>';
   const faq = [
     ['What information does ENZO need to quote ' + c.name + '?', 'Composition, yarn counts, EPI × PPI, weave, width, GSM target, finish, shade (or greige), order volume in metres and target timeline. Partial information is fine; ENZO replies with what is missing.'],
     ['Is a sample available before a bulk order?', 'Sampling arrangements depend on the construction and are agreed in the quotation. Ask for sample terms in your RFQ.'],
@@ -51,7 +51,7 @@ DATA.categories.forEach(c => {
   ];
   const process = '<ol class="b2-steps c4"><li class="b2-step"><h3>Specify</h3><p>You send the spec or a reference sample. Tools and templates are on this site.</p></li><li class="b2-step"><h3>Review &amp; quote</h3><p>ENZO checks the construction and replies with questions or a quotation.</p></li><li class="b2-step"><h3>Weave &amp; dye</h3><p>Made to your specification, dyed where required.</p></li><li class="b2-step"><h3>Inspect &amp; dispatch</h3><p>Independent final inspection before the fabric leaves.</p></li></ol>';
   const body = head(base, crumbs, esc(c.h1), esc(c.intro), rfqBtn(base, 'Request a quote for ' + c.name, qs) + waBtn(base, 'Discuss specs on WhatsApp', 'Category: ' + c.name, spec), 'wide') +
-    sec('<div class="b2-split"><div><h2>Specification block</h2><p class="small">Items marked <span class="b2-verify">[VERIFY SPEC]</span> are confirmed with ENZO per quality before quoting.</p>' + table(null, rows) + '<div class="b2-actions">' + rfqBtn(base, 'Request a quote', qs) + '<a class="btn btn-secondary" href="' + base + 'tools/gsm-calculator/">GSM calculator</a></div></div><div><h2>Photography</h2>' + photo + '</div></div>') +
+    sec('<div class="b2-split"><div><h2>Specification block</h2><p class="small">Every specification is confirmed in writing in your quotation.</p>' + table(null, rows) + '<div class="b2-actions">' + rfqBtn(base, 'Request a quote', qs) + '<a class="btn btn-secondary" href="' + base + 'tools/gsm-calculator/">GSM calculator</a></div></div><div><h2>Photography</h2>' + photo + '</div></div>') +
     sec('<h2>How an order runs</h2>' + process + '<p class="small" style="margin-top:var(--s3)">Read the full operating model on the <a class="b2-link" href="' + base + 'manufacturing/">manufacturing page</a>.</p>', 'alt') +
     sec('<div class="b2-split"><div><h2>Related tools and guides</h2><div class="b2-related"><a href="' + base + 'tools/yarn-count-converter/">Yarn count converter<small>Ne, Tex, Denier, Nm; 36/1 vs 36/2</small></a><a href="' + base + 'tools/spec-comparison/">Specification comparison tool<small>Compare two constructions</small></a><a href="' + base + 'knowledge-centre/how-to-write-a-woven-fabric-specification-for-an-rfq/">How to write a fabric specification<small>Knowledge Centre</small></a><a href="' + base + 'resources/">Resource guides<small>Printable spec sheet and checklist</small></a></div></div><div><h2>Questions</h2>' + faqHTML(faq) + '</div></div>') +
     ctaBand(base, 'Ready to specify ' + esc(c.name) + '?', 'Send what you have. ENZO reviews the specification before quoting.', qs, spec);
@@ -68,7 +68,7 @@ DATA.categories.forEach(c => {
     ['Who inspects the fabric before dispatch?', 'An independent final quality inspection is carried out before dispatch.']
   ];
   const body = head(base, crumbs, 'Any woven fabric, easily produced', 'Send your specification. ENZO quotes, makes the fabric and inspects it before dispatch.', rfqBtn(base, 'Request a quote') + waBtn(base, 'Ask about production on WhatsApp', 'Manufacturing page'), 'wide') +
-    sec('<h2>From enquiry to dispatch</h2><ol class="b2-steps c4"><li class="b2-step"><h3>Specification</h3><p>You send composition, counts, EPI × PPI, width and volume. Use the <a class="b2-link" href="' + base + 'quote/">RFQ</a>.</p></li><li class="b2-step"><h3>Quotation</h3><p>ENZO reviews the specification and quotes, with the timeline.</p></li><li class="b2-step"><h3>Production</h3><p>The fabric is made to the approved specification, dyed where the order needs it.</p></li><li class="b2-step"><h3>Inspection &amp; dispatch</h3><p>Independent final inspection, then dispatch.</p></li></ol><p class="small" style="margin-top:var(--s3)">Lead times are given in the quotation ' + VERIFY + '.</p>', 'alt') +
+    sec('<h2>From enquiry to dispatch</h2><ol class="b2-steps c4"><li class="b2-step"><h3>Specification</h3><p>You send composition, counts, EPI × PPI, width and volume. Use the <a class="b2-link" href="' + base + 'quote/">RFQ</a>.</p></li><li class="b2-step"><h3>Quotation</h3><p>ENZO reviews the specification and quotes, with the timeline.</p></li><li class="b2-step"><h3>Production</h3><p>The fabric is made to the approved specification, dyed where the order needs it.</p></li><li class="b2-step"><h3>Inspection &amp; dispatch</h3><p>Independent final inspection, then dispatch.</p></li></ol><p class="small" style="margin-top:var(--s3)">Lead times are given in the quotation.</p>', 'alt') +
     sec('<h2>Frequently asked</h2>' + faqHTML(faq)) +
     ctaBand(base, 'Need a woven fabric made?', 'Send a specification or a reference sample.', '', 'Manufacturing page');
   out.push({ path: p, html: page({ path: p, title: 'Manufacturing | ENZO Textiles', desc, crumbs, ld: [faqLD(faq)], body }) });
