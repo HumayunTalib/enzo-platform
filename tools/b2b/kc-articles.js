@@ -152,7 +152,7 @@ ${h2('greige', 'Greige or dyed')}
 <p>Greige fabric is woven but not yet dyed or finished. A buyer with their own dyeing arrangement may want greige; a buyer who wants fabric ready to cut will want it dyed. If you order dyed fabric, state the shade reference and how it will be approved, because colour is the commonest source of rejection.</p>
 ${h2('choose', 'A simple way to choose')}
 <ul><li>If the construction and colour you need already exist in stock and the quantity fits, ready stock is the shorter route.</li><li>If you need a specific construction, count, width or shade, or a larger quantity, specify a custom weave.</li><li>If you are not sure, send the specification anyway and ask which route fits.</li></ul>
-<p>See the current ready-stock lot on the <a href="${B}store.html">Ready Stock page</a>, or write the specification for a custom weave using ${art('how-to-write-a-woven-fabric-specification-for-an-rfq', 'the specification guide')}. The ${tool('fabric-cost-estimator', 'fabric cost estimator')} helps you compare routes with your own prices.</p>`
+<p>Write the specification for a custom weave using ${art('how-to-write-a-woven-fabric-specification-for-an-rfq', 'the specification guide')}. The ${tool('fabric-cost-estimator', 'fabric cost estimator')} helps you compare routes with your own prices.</p>`
 };
 
 /* ===== 7. shuttleless looms ===== */

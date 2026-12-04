@@ -8,7 +8,7 @@
       "h1": "PV Suiting Fabrics: Polyester-Viscose Woven Fabric, Wholesale from Lahore",
       "title": "PV Suiting Fabrics — Wholesale Polyester-Viscose | ENZO",
       "desc": "Wholesale polyester-viscose (PV) woven suiting fabric from ENZO Textiles, Lahore. Spec block, custom constructions (36/1, 37/1, 26/1 PV) and RFQ for B2B buyers.",
-      "intro": "Polyester-viscose (PV) is the working blend for men's unstitched suiting. ENZO weaves PV constructions to order and holds a limited ready-stock PV lot. Every quality is quoted from a written specification so that both sides agree what is being bought.",
+      "intro": "Polyester-viscose (PV) is the working blend for men's unstitched suiting. ENZO weaves PV constructions to order. Every quality is quoted from a written specification so that both sides agree what is being bought.",
       "composition": "Polyester / viscose (PV) blend, woven. Blend ratio per quality:",
       "yarnCount": "Counts ENZO weaves include 36/1, 37/1 and 26/1 PV, plus custom counts. Count per quality:",
       "weave": "EPI × PPI and weave per quality (a PV Blend running quality is listed at 100 × 80 ends × picks per inch; weave and counts to be confirmed):",
@@ -17,9 +17,9 @@
       "moq": "VERIFY",
       "custom": "Construction (EPI × PPI), yarn count, width, shade (dyed through external dyeing partners) and finish can be specified per order.",
       "formCategory": "PV Suiting Fabrics", "formComposition": "Polyester/Viscose (PV)",
-      "photos": ["assets/stock/MOSES-001.webp", "assets/stock/MOSES-002.webp", "assets/stock/MOSES-007.webp"],
-      "photoAlt": ["MOSES PV blend fabric in teal", "MOSES PV blend fabric in navy", "MOSES PV blend fabric in royal blue"],
-      "photoNote": "MOSES: PV blend, ready-stock lot (seven colours)."
+      "photos": ["assets/products/pv-suiting/pv-teal.webp", "assets/products/pv-suiting/pv-navy.webp", "assets/products/pv-suiting/pv-royal-blue.webp"],
+      "photoAlt": ["PV blend fabric in teal", "PV blend fabric in navy", "PV blend fabric in royal blue"],
+      "photoNote": "PV blend fabric, finished."
     },
     {
       "slug": "mens-woven-suiting",

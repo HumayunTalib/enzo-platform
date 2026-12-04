@@ -11,7 +11,7 @@ const out = [];
   const p = 'products/', base = L.baseOf(p), crumbs = [['Home', ''], ['Products', p]];
   const cards = DATA.categories.map(c => '<a class="b2-card" href="' + base + p + c.slug + '/"><span class="b2-kicker">Category</span><h3>' + esc(c.name) + '</h3><p>' + esc(c.short) + '</p><span class="more">View specification →</span></a>').join('');
   const faq = [
-    ['Does ENZO sell fabric to consumers?', 'No. ENZO supplies woven fabric to wholesalers, garment manufacturers, brands, sourcing agents and traders. A small ready-stock lot is available in the Ready Stock section for buyers who need fabric already in hand.'],
+    ['Does ENZO sell fabric to consumers?', 'No. ENZO supplies woven fabric to wholesalers, garment manufacturers, brands, sourcing agents and traders.'],
     ['What is the minimum order quantity?', 'Minimum order quantity depends on the construction and on whether the fabric is ready stock or custom woven. It is confirmed in the quotation for your specification.'],
     ['Can ENZO weave a construction that is not listed?', 'Yes. Custom constructions are ENZO\'s core work: send composition, counts, EPI × PPI, weave and width, and ENZO reviews the specification before quoting.'],
     ['How do I work out the weight of a construction before ordering?', 'Use the GSM calculator with your EPI, PPI and yarn counts; the result is a theoretical weight that ENZO confirms on a sample.']
@@ -23,7 +23,7 @@ const out = [];
       '<a class="b2-card flat" href="' + base + 'tools/gsm-calculator/"><h3>GSM calculator</h3><p>Weight from EPI, PPI, counts and crimp.</p></a>' +
       '<a class="b2-card flat" href="' + base + 'tools/fabric-construction/"><h3>Construction calculator</h3><p>Cover factor, balance and weave float.</p></a>' +
       '<a class="b2-card flat" href="' + base + 'resources/"><h3>Specification sheet template</h3><p>A print-ready sheet to complete and send.</p></a></div>', 'alt') +
-    sec('<div class="b2-split"><div><h2>Small-batch finished fabric</h2><div class="b2-prose"><p>When a buyer cannot take a full lot, ENZO sells finished fabric in small batches, listed with colours and article codes. Bulk orders are woven to specification and sold as greige.</p></div><div class="b2-actions" style="margin-top:var(--s3)"><a class="btn btn-secondary" href="' + base + 'store.html">View small-batch fabric</a></div></div><div><h2>Frequently asked</h2>' + faqHTML(faq) + '</div></div>') +
+    sec('<div class="b2-split"><div><h2>Small-batch finished fabric</h2><div class="b2-prose"><p>When a buyer cannot take a full lot, ENZO sells finished fabric in small batches, quoted on request. Bulk orders are woven to specification and sold as greige.</p></div><div class="b2-actions" style="margin-top:var(--s3)"><a class="btn btn-secondary" href="' + base + 'quote/">Request a quote</a></div></div><div><h2>Frequently asked</h2>' + faqHTML(faq) + '</div></div>') +
     ctaBand(base, 'Send the specification you have', 'Partial specifications are fine. ENZO reviews what you send and replies with questions or a quotation.', '', 'Products overview');
   out.push({ path: p, html: page({ path: p, title: 'Woven Fabric Products for B2B Buyers | ENZO Textiles', desc: 'PV suiting, men\'s woven suiting and custom greige or dyed woven fabric from ENZO Textiles, Lahore. Wholesale only. View specifications and request a quote.', crumbs, pageType: 'CollectionPage', ld: [{ '@type': 'ItemList', itemListElement: DATA.categories.map((c, i) => ({ '@type': 'ListItem', position: i + 1, name: c.name, url: url(p + c.slug + '/') })) }, faqLD(faq)], body, scripts: ['js/motion.js'].slice(0, 0) }) });
 })();
@@ -42,7 +42,7 @@ DATA.categories.forEach(c => {
   ];
   rows[0][1] = esc(c.composition.replace(/:$/, '')) + (c.composition.endsWith(':') ? ': ' + VERIFY : '');
   const photo = c.photos.length
-    ? '<div class="b2-photos">' + c.photos.map((s, i) => '<img src="' + base + s + '" alt="' + attr(c.photoAlt[i]) + '" loading="lazy" width="400" height="400">').join('') + '</div><p class="small" style="margin-top:8px">' + esc(c.photoNote) + ' <a class="b2-link" href="' + base + 'store.html">See the ready-stock lot</a>.</p>'
+    ? '<div class="b2-photos">' + c.photos.map((s, i) => '<img src="' + base + s + '" alt="' + attr(c.photoAlt[i]) + '" loading="lazy" width="400" height="400">').join('') + '</div><p class="small" style="margin-top:8px">' + esc(c.photoNote) + '</p>'
     : '<div class="b2-ph"><div>Product photography for this category to be supplied.<br>' + VERIFY + '</div></div>';
   const faq = [
     ['What information does ENZO need to quote ' + c.name + '?', 'Composition, yarn counts, EPI × PPI, weave, width, GSM target, finish, shade (or greige), order volume in metres and target timeline. Partial information is fine; ENZO replies with what is missing.'],

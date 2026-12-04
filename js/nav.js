@@ -72,12 +72,12 @@
      Resolved against the page URL, so it works on the live domain, a
      project-path URL and file:// previews. Directory links (products/,
      tools/ ...) stay highlighted on every page inside that section;
-     file links (store.html) match on the exact file. */
+     file links (about.html) match on the exact file. */
   var norm = function (p) { return p.replace(/index\.html$/, ''); };
   var here = norm(window.location.pathname);
   document.querySelectorAll('.nav a, .mobile-nav a').forEach(function (link) {
     var raw = link.getAttribute('href') || '';
-    if (!raw || raw.charAt(0) === '#') return;
+    if (!raw || raw.charAt(0) === '#' || link.host !== window.location.host) return;
     var p;
     try { p = norm(new URL(link.href, window.location.href).pathname); } catch (e) { return; }
     var section = /\/$/.test(raw) && p.length > 1;
