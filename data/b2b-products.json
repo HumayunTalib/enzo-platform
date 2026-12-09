@@ -82,7 +82,7 @@
         ],
         [
           "Finish / state",
-          "Dyed and finished [VERIFY: finish type and shades]"
+          "Dyed, normal finish. Shades on request"
         ],
         [
           "Ready stock",
@@ -122,15 +122,15 @@
         ],
         [
           "Count / construction",
-          "PV counts ENZO weaves: 36/1, 37/1, 26/1. Constructions: [VERIFY: PV constructions in the 25 Dec lots]"
+          "Any construction, to your specification. PV counts ENZO weaves: 36/1, 37/1, 26/1"
         ],
         [
           "Width / GSM",
-          "Width: [VERIFY: PV finished width]. GSM: on request"
+          "Width: 60–64 in. GSM: on request"
         ],
         [
           "Finish / state",
-          "[VERIFY: greige, finished, or both]"
+          "Greige or finished, to order"
         ],
         [
           "Availability",
@@ -142,7 +142,7 @@
         ],
         [
           "MOQ",
-          "[VERIFY: minimum per shade]"
+          "12,000 m"
         ],
         [
           "Applications",
@@ -166,11 +166,11 @@
     {
       "slug": "yarn",
       "name": "Spun Yarn",
-      "short": "Spun at ENZO's own facility, made to any spec. Fancy yarn in stock, including the Twira Series.",
+      "short": "Spun at ENZO's own facility, made to any spec. In stock: Twira Series fancy yarn, 40/1 poly-acrylic.",
       "h1": "Spun Yarn: Made to Any Specification, Fancy Yarn in Stock",
       "title": "Spun Yarn — Made to Spec, Twira Fancy Yarn in Stock | ENZO",
       "desc": "Yarn spun at ENZO Textiles' own facility in Pakistan, made to any count and blend in bulk. Fancy yarn in stock, including the Twira Series. For weavers and traders.",
-      "intro": "Most of the fabric ENZO weaves is spun first at ENZO's own facility. The same spinning supplies yarn to outside buyers: made to any specification in bulk, or from stock. Fancy yarn is in stock now, including the Twira Series.",
+      "intro": "Most of the fabric ENZO weaves is spun first at ENZO's own facility. The same spinning supplies yarn to outside buyers: made to any specification in bulk, or from stock. Fancy yarn is in stock now, including the Twira Series (40/1, poly-acrylic).",
       "spec": [
         [
           "Composition",
@@ -186,7 +186,7 @@
         ],
         [
           "In stock",
-          "Fancy yarn, including the Twira Series (taupe, sand and natural shades shown). [VERIFY: counts, blend and bags per shade]"
+          "Twira Series fancy yarn: 40/1, poly-acrylic blend (taupe, sand and natural shades shown). [VERIFY: bags per shade]"
         ],
         [
           "Packing",
@@ -209,9 +209,9 @@
         "assets/products/yarn/twira-natural.webp"
       ],
       "photoAlt": [
-        "Twira Series fancy yarn cone, taupe shade, close-up of the winding",
-        "Twira Series fancy yarn cone, sand shade, close-up of the winding",
-        "Twira Series fancy yarn cone, natural shade, close-up of the winding"
+        "Twira Series 40/1 poly-acrylic fancy yarn cone, taupe shade, close-up of the winding",
+        "Twira Series 40/1 poly-acrylic fancy yarn cone, sand shade, close-up of the winding",
+        "Twira Series 40/1 poly-acrylic fancy yarn cone, natural shade, close-up of the winding"
       ],
       "photoNote": "Twira Series fancy yarn from ENZO stock. Shades vary by screen; ask for a cone sample."
     },

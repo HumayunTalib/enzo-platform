@@ -56,10 +56,9 @@ Find them all: `grep -rn "\[VERIFY:" --include=*.html --include=*.json . | grep 
 Confirmed by owner 2026-12-09 and now live in the data: cotton greige 102×84/60s×60s 64in (7,800 m, Rs 290/m) and 90×76/52s×52s 61in (18,000 m, Rs 250/m); finished lots 112×84/36s×36s (Rs 475/m) and 100×80/36s×36s (Rs 425/m); PV from 25 Dec 2026; Incoterms FOB and EXW; yarn produced to any spec.
 Also confirmed 2026-12-09: Eid 112×84 is the finished 112×84 lot (Rs 475/m); greige MOQ 12,000 m; finished stock from 100 m; GSM not available yet (shown as "on request"); upcoming lot rates TBD; FOB port Karachi.
 Also confirmed 2026-12-09 (later): Eid page retired (redirects to finished lots; Eid lot = finished 112×84); finished width 54 in and wider; PV 90:10; export documents on request; yarn spun in-house to any spec, fancy yarn incl. Twira Series in stock (photos from owner, cropped and light-corrected only).
-- [ ] Finished lots: fibre composition; finish type and shades; metres per lot
-- [ ] PV (25 Dec): constructions; width; greige or finished; MOQ; price (TBD)
+Also confirmed: finished finish normal; PV any construction, 60–64 in, MOQ 12,000 m; Twira 40/1 poly-acrylic; no current certifications (About updated).
+- [ ] Finished lots: fibre composition; metres per lot
+- [ ] Yarn: Twira bags per shade; bag weight and cones; MOQ for made-to-spec yarn
 - [ ] GSM for every quality, when available (replace "on request")
-- [ ] Yarn: Twira Series counts, blend and bags per shade; bag weight; MOQ for made-to-spec yarn
 - [ ] Fibre: type; denier and cut length; grade; stock; MOQ
-- [ ] About: which yarn-supplier certificates are current and can be shown to buyers
 - [ ] Finished stock total (approx. 20,000 m) is still from the earlier brief: confirm
