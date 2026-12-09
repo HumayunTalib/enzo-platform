@@ -20,31 +20,26 @@
     var h = root.getBoundingClientRect().top + window.scrollY - 100; if (window.scrollY > h) window.scrollTo({ top: h, behavior: 'smooth' });
   }
   var RULES = {
-    name: [function (v) { return v.length >= 2; }, 'Enter your full name.'],
-    company: [function (v) { return v.length >= 2; }, 'Enter your company name.'],
-    country: [function (v) { return v.length >= 2; }, 'Choose or type your country.'],
-    buyer_role: [function (v) { return !!v; }, 'Select your role.'],
-    email: [function (v) { return /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v); }, 'Enter a valid email address.'],
-    phone: [function (v) { return /^[+0-9][0-9\s\-()]{7,20}$/.test(v); }, 'Enter a valid WhatsApp / phone number with country code.'],
-    category: [function (v) { return !!v; }, 'Select a fabric category.'],
-    composition: [function (v) { return v.length >= 2; }, 'Enter the composition (e.g. polyester/viscose ratio).'],
-    volume: [function (v) { return /^[0-9][0-9,\.]*$/.test(v) && parseFloat(v.replace(/,/g, '')) > 0; }, 'Enter the order volume in metres (numbers only).'],
-    order_type: [function (v) { return !!v; }, 'Choose ready stock or custom weave.'],
-    timeline: [function (v) { return !!v; }, 'Select a target timeline.']
+    name: [function (v) { return v.length >= 2; }, 'Enter your name.'],
+    email: [function (v) { return !v || /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v); }, 'That email address does not look right.'],
+    phone: [function (v) { return !v || /^[+0-9][0-9\s\-()]{7,20}$/.test(v); }, 'Enter a WhatsApp / phone number with country code.'],
+    contact: [function () { return !!(val('phone') || val('email')); }, 'Give a WhatsApp number or an email so ENZO can reply.'],
+    category: [function (v) { return !!v; }, 'Select the item or lot you are asking about.'],
+    volume: [function (v) { return /[0-9]/.test(v); }, 'Enter the quantity (e.g. 5,000 m or 20 bags).']
   };
-  var STEPS = [['name', 'company', 'country', 'buyer_role', 'email', 'phone'], ['category', 'composition', 'volume', 'order_type', 'timeline'], []];
+  var STEPS = [['name', 'email', 'phone', 'contact'], ['category', 'volume'], []];
   function check(names) {
     var ok = true, first = null;
     names.forEach(function (n) {
-      var q = form.querySelector('[data-q="' + n + '"]'), rule = RULES[n], v = val(n), good = rule[0](v);
-      if (q) { q.classList.toggle('bad', !good); var er = q.querySelector('.err'); if (er) er.textContent = good ? '' : rule[1]; }
+      var q = form.querySelector('[data-q="' + (n === 'contact' ? 'phone' : n) + '"]'), rule = RULES[n], v = val(n), good = rule[0](v);
+      if (q && !(n === 'contact' && good)) { q.classList.toggle('bad', !good); var er = q.querySelector('.err'); if (er) er.textContent = good ? '' : rule[1]; }
       if (!good) { ok = false; if (!first) first = q; }
     });
     if (first) { var f = first.querySelector('input,select,textarea'); if (f) f.focus(); }
     return ok;
   }
   function fields() {
-    return [['Name', val('name')], ['Company', val('company')], ['Country', val('country')], ['Buyer role', val('buyer_role')], ['Email', val('email')], ['WhatsApp / phone', val('phone')], ['Fabric category', val('category')], ['Composition', val('composition')], ['Construction / GSM', val('construction')], ['Width', val('width')], ['Order volume (m)', val('volume')], ['Order type', val('order_type')], ['Target timeline', val('timeline')], ['Notes', val('notes')]].filter(function (x) { return x[1]; });
+    return [['Name', val('name')], ['Company', val('company')], ['Country', val('country')], ['Buyer role', val('buyer_role')], ['Email', val('email')], ['WhatsApp / phone', val('phone')], ['Item / lot', val('category')], ['Target spec', val('composition')], ['Construction / GSM', val('construction')], ['Width', val('width')], ['Quantity', val('volume')], ['Request type', val('order_type')], ['Target timeline', val('timeline')], ['Notes', val('notes')]].filter(function (x) { return x[1]; });
   }
   function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
   function summary() { root.querySelector('[data-summary]').innerHTML = '<dl>' + fields().map(function (x) { return '<dt>' + esc(x[0]) + '</dt><dd>' + esc(x[1]) + '</dd>'; }).join('') + '</dl>'; }
@@ -58,7 +53,7 @@
     if (form.querySelector('[name=_gotcha]').value) return;
     if (!check(STEPS[0]) ) { show(0); return; } if (!check(STEPS[1])) { show(1); return; }
     var b = root.querySelector('[data-send]'); b.disabled = true; b.textContent = 'Sending…'; say('', true);
-    var fd = new FormData(form); fd.set('_subject', 'RFQ — ' + val('category') + ' — ' + val('company') + ' (' + val('country') + ')'); fd.set('_replyto', val('email')); fd.set('source_page', location.href);
+    var fd = new FormData(form); fd.set('_subject', 'RFQ — ' + val('category') + ' — ' + (val('company') || val('name')) + (val('country') ? ' (' + val('country') + ')' : '')); if (val('email')) fd.set('_replyto', val('email')); fd.set('source_page', location.href);
     fetch(form.action, { method: 'POST', body: fd, headers: { Accept: 'application/json' } })
       .then(function (r) { return r.json().catch(function () { return {}; }).then(function (d) { return { ok: r.ok, d: d }; }); })
       .then(function (x) {

@@ -6,8 +6,11 @@ const CSP = (fs.readFileSync('about.html', 'utf8').match(/Content-Security-Polic
 const CSS_V = 15;
 const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const attr = esc;
-const VERIFY = '<span class="b2-verify">confirmed in your quotation</span>';
-const VERIFY_X = t => '<span class="b2-verify">confirmed in your quotation</span>' + (t ? ' <span class="small">' + t + '</span>' : '');
+/* Unconfirmed facts render as a visible [VERIFY: …] placeholder. Fill the real value in data/b2b-products.json
+ * (or the page generator) before publishing; never replace with a guess. */
+const VF = what => '<span class="b2-verify">[VERIFY: ' + esc(what) + ']</span>';
+const VERIFY = VF('to be confirmed');
+const VERIFY_X = t => VF(t || 'to be confirmed');
 
 function depthOf(p) { return p.replace(/\/$/, '').split('/').filter(Boolean).length; }
 function baseOf(p) { return '../'.repeat(depthOf(p)); }
@@ -97,4 +100,4 @@ function head(base, crumbs, h1, lead, actions, cls) {
 }
 const sec = (inner, cls) => '<section class="b2-sec ' + (cls || '') + '"><div class="container">' + inner + '</div></section>';
 
-module.exports = { SITE, ORG, esc, attr, VERIFY, VERIFY_X, depthOf, baseOf, url, breadcrumbLD, crumbsHTML, waBtn, rfqBtn, ctaBand, faqHTML, faqLD, table, page, head, sec, WA_ICON };
+module.exports = { SITE, ORG, esc, attr, VF, VERIFY, VERIFY_X, depthOf, baseOf, url, breadcrumbLD, crumbsHTML, waBtn, rfqBtn, ctaBand, faqHTML, faqLD, table, page, head, sec, WA_ICON };

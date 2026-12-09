@@ -16,23 +16,23 @@ const slugOf = n => n.toLowerCase().replace(/ /g, '-');
   const p = 'products/eid-wash-and-wear-112x84/', base = L.baseOf(p);
   const name = 'Eid Wash & Wear 112 × 84';
   const crumbs = [['Home', ''], ['Products', 'products/'], [name, p]];
-  const qs = 'category=' + encodeURIComponent("Men's Woven Suiting") + '&notes=' + encodeURIComponent('Eid Wash & Wear 112x84');
+  const qs = 'category=' + encodeURIComponent('Eid Wash & Wear 112×84');
   const spec = 'Eid Wash & Wear 112x84';
 
   const weight = '<div class="eid-weight" role="img" aria-label="Fabric weight: medium on a low to high scale">' +
     ['Low', 'Medium', 'High'].map((t, i) => '<div class="eid-w' + (i === 1 ? ' on' : '') + '"><span></span><small>' + t + '</small></div>').join('') +
-    '</div><p class="small" style="margin-top:6px">GSM is confirmed on a weighed sample.</p>';
+    '</div><p class="small" style="margin-top:6px">GSM on request; confirmed on a weighed sample.</p>';
 
   const rows = [
-    ['Construction', '112 × 84 (reed × pick)'],
-    ['Fabric type', 'Wash &amp; wear, woven'],
+    ['Construction', '112 × 84 (reed × pick) / 36s × 36s'],
+    ['Fabric type', 'Wash &amp; wear, woven. Composition: ' + L.VF('fibre composition')],
     ['Fabric weight', weight],
     ['Shades', '11 (see the shade card below)'],
     ['Season', 'All season'],
     ['Bulk supply', 'Greige, by the lot'],
     ['Small batches', 'Finished fabric, for buyers who cannot take a full lot'],
-    ['MOQ and lead time', 'Confirmed in the quotation'],
-    ['Price', 'Quote on request']
+    ['Minimum order', 'Finished: from 100 m. Greige: 12,000 m'],
+    ['Price', 'Rs 475 / m (finished). Tax, freight and price validity confirmed in the quotation']
   ];
 
   const swatches = '<div class="eid-shades">' + SHADES.map((s, i) =>
@@ -48,9 +48,10 @@ const slugOf = n => n.toLowerCase().replace(/ /g, '-');
   const faq = [
     ['What does 112 × 84 mean?', '112 is the reed (ends per inch in the warp) and 84 is the pick (picks per inch in the weft). Together they describe how closely the cloth is woven.'],
     ['Can I buy greige and finish it myself?', 'Yes. Bulk greige is sold by the lot to processors, converters, wholesalers and exporters.'],
-    ['I only need a small quantity. Can I still buy?', 'Yes. Finished fabric is available in small batches for stitching units, shops and smaller brands. The batch size is confirmed in the quotation.'],
+    ['I only need a small quantity. Can I still buy?', 'Yes. Finished fabric is sold from 100 m, at Rs 475 per metre.'],
     ['When should I book for Eid?', 'Wholesalers stock before Ramadan, so book early. Send your quantity and shades on WhatsApp and ENZO replies with the timeline for your order.'],
-    ['What is the GSM?', 'The fabric sits in the medium weight range. The exact GSM is confirmed on a weighed sample before you book bulk.']
+    ['What is the GSM?', 'The fabric sits in the medium weight range. GSM is given on request and confirmed on a weighed sample.'],
+    ['What does it cost and what is the minimum?', 'Finished fabric is Rs 475 per metre, from 100 m. Bulk greige is sold from 12,000 m.']
   ];
 
   const body = head(base, crumbs, 'Eid Wash &amp; Wear 112 × 84: Bulk Greige and Small-Batch Finished',
@@ -66,7 +67,7 @@ const slugOf = n => n.toLowerCase().replace(/ /g, '-');
     '.eid-shades{display:grid;gap:var(--s2);grid-template-columns:repeat(2,1fr)}@media(min-width:720px){.eid-shades{grid-template-columns:repeat(4,1fr)}}@media(min-width:1000px){.eid-shades{grid-template-columns:repeat(6,1fr)}}' +
     '.eid-shade{margin:0}.eid-shade img{width:100%;height:auto;aspect-ratio:1;object-fit:cover;border-radius:var(--r2);border:1px solid var(--line)}.eid-shade figcaption{display:flex;justify-content:space-between;font-size:var(--fs-sm);margin-top:6px}.eid-shade figcaption span{color:var(--slate)}</style>';
 
-  const desc = 'Eid wash & wear woven at 112 × 84 in 11 shades, medium weight. Bulk greige by the lot or small-batch finished fabric from ENZO Textiles. Quote on request.';
+  const desc = 'Eid wash & wear 112 × 84 / 36s × 36s in 11 shades. Finished at Rs 475/m from 100 m, or bulk greige from 12,000 m. ENZO Textiles, Lahore.';
   const ld = [{ '@type': 'Product', name: 'Eid Wash & Wear 112 × 84', description: desc, category: 'Woven fabric', material: 'Wash and wear woven fabric',
     color: SHADES.map(s => s[0]).join(', '), brand: { '@type': 'Brand', name: 'ENZO Textiles' }, manufacturer: { '@id': SITE + '/#organization' }, url: url(p),
     image: [url(IMG + 'eid-112x84-photo.webp'), url(IMG + 'eid-112x84-shade-card.webp')] }, faqLD(faq)];

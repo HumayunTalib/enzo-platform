@@ -1,61 +1,255 @@
 {
-  "_note": "Single source for category spec blocks. Anything not confirmed by ENZO is the literal string VERIFY and renders as a [VERIFY SPEC] marker. Do not replace with guesses.",
+  "_note": "Single source for the product spec blocks. Any value not confirmed by ENZO is written as [VERIFY: what is needed] and renders as a visible placeholder. Replace the token with the real figure; never with a guess. Spec rows render in order: label, value. Priority: fabric manufacturing first; yarn and fibre are secondary and listed last. Availability and prices confirmed by the owner 2026-12-09.",
+  "stockSummary": {
+    "greige": "25,800 m",
+    "finished": "approx. 20,000 m",
+    "yarn": "approx. 200 bags",
+    "fibre": "[VERIFY: fibre quantity in stock]"
+  },
   "categories": [
     {
-      "slug": "pv-suiting-fabrics",
-      "name": "PV Suiting Fabrics",
-      "short": "Polyester-viscose woven fabric for men's unstitched suiting.",
-      "h1": "PV Suiting Fabrics: Polyester-Viscose Woven Fabric, Wholesale from Lahore",
-      "title": "PV Suiting Fabrics — Wholesale Polyester-Viscose | ENZO",
-      "desc": "Wholesale polyester-viscose (PV) woven suiting fabric from ENZO Textiles, Lahore. Spec block, custom constructions (36/1, 37/1, 26/1 PV) and RFQ for B2B buyers.",
-      "intro": "Polyester-viscose (PV) is the working blend for men's unstitched suiting. ENZO weaves PV constructions to order. Every quality is quoted from a written specification so that both sides agree what is being bought.",
-      "composition": "Polyester / viscose (PV) blend, woven. Blend ratio per quality:",
-      "yarnCount": "Counts ENZO weaves include 36/1, 37/1 and 26/1 PV, plus custom counts. Count per quality:",
-      "weave": "EPI × PPI and weave per quality (a PV Blend running quality is listed at 100 × 80 ends × picks per inch):",
-      "width": "VERIFY", "gsm": "VERIFY", "finish": "VERIFY",
-      "applications": "Men's unstitched suiting; uniform and formal-wear programmes.",
-      "moq": "VERIFY",
-      "custom": "Construction (EPI × PPI), yarn count, width, shade (dyed through external dyeing partners) and finish can be specified per order.",
-      "formCategory": "PV Suiting Fabrics", "formComposition": "Polyester/Viscose (PV)",
-      "photos": ["assets/products/pv-suiting/pv-teal.webp", "assets/products/pv-suiting/pv-navy.webp", "assets/products/pv-suiting/pv-royal-blue.webp"],
-      "photoAlt": ["PV blend fabric in teal", "PV blend fabric in navy", "PV blend fabric in royal blue"],
-      "photoNote": "PV blend fabric, finished."
+      "slug": "custom-greige-dyed-woven",
+      "name": "Greige Cotton Fabric",
+      "short": "In stock: cotton greige 102 × 84 at Rs 290/m and 90 × 76 at Rs 250/m. Custom constructions woven to spec.",
+      "h1": "Greige Cotton Fabric: Ready Stock and Custom Constructions",
+      "title": "Greige Cotton Fabric — Ready Stock from Rs 250/m | ENZO",
+      "desc": "Cotton greige in stock at ENZO Textiles, Lahore: 102 × 84 / 60s × 60s, 64\" at Rs 290/m and 90 × 76 / 52s × 52s, 61\" at Rs 250/m. Custom constructions to spec.",
+      "intro": "Two cotton greige constructions are in stock now and ship from Lahore. Other constructions are woven to the buyer's specification. Processors, converters, traders and exporters buy greige by the lot for their own dyeing and finishing, or have it dyed to shade through ENZO's dyeing partners.",
+      "spec": [
+        [
+          "Composition",
+          "Cotton"
+        ],
+        [
+          "Construction (ends × picks / counts)",
+          "102 × 84 / 60s × 60s · 90 × 76 / 52s × 52s"
+        ],
+        [
+          "Width",
+          "102 × 84: 64 in · 90 × 76: 61 in"
+        ],
+        [
+          "GSM",
+          "On request; confirmed on a weighed sample"
+        ],
+        [
+          "State",
+          "Greige (unfinished). Dyed to shade on request through external dyeing partners"
+        ],
+        [
+          "Ready stock",
+          "102 × 84: 7,800 m · 90 × 76: 18,000 m"
+        ],
+        [
+          "Price (greige)",
+          "102 × 84: Rs 290 / m · 90 × 76: Rs 250 / m. Tax, freight and price validity confirmed in the quotation"
+        ],
+        [
+          "MOQ",
+          "12,000 m"
+        ],
+        [
+          "Custom options",
+          "Composition, counts, EPI × PPI, weave, width, greige or dyed, shade and finish"
+        ]
+      ],
+      "formCategory": "Greige cotton fabric",
+      "formComposition": "Cotton",
+      "photos": [],
+      "photoAlt": [],
+      "photoNote": ""
     },
     {
       "slug": "mens-woven-suiting",
-      "name": "Men's Woven Suiting",
-      "short": "Unstitched men's suiting in woven PV and cotton-blend constructions.",
-      "h1": "Men's Woven Suiting Fabric: Unstitched Suiting for Wholesalers and Garment Makers",
-      "title": "Men's Woven Suiting Fabric — Wholesale | ENZO Textiles",
-      "desc": "Men's unstitched woven suiting fabric in PV and cotton-blend constructions, supplied wholesale by ENZO Textiles, Lahore. Spec block and RFQ for B2B buyers.",
-      "intro": "Men's unstitched suiting is ENZO's core category: woven PV and cotton-blend cloth sold by the roll or bulk lot to wholesalers, garment manufacturers, brands and sourcing agents. ENZO does not sell to retail consumers.",
-      "composition": "PV and cotton-blend woven suiting. Composition and ratio per quality:",
-      "yarnCount": "Counts ENZO weaves include 36/1, 37/1 and 26/1 PV, plus custom counts. Count per quality:",
-      "weave": "EPI × PPI and weave per quality (a Cotton running quality is listed at 112 × 84 and a Poly Linen at 80 × 72 ends × picks per inch; confirm before quoting):",
-      "width": "VERIFY", "gsm": "VERIFY", "finish": "VERIFY",
-      "applications": "Men's unstitched suiting (shalwar kameez and similar); uniform and formal-wear programmes.",
-      "moq": "VERIFY",
-      "custom": "Composition, construction, width, shade (external dyeing partners) and finish can be specified per order.",
-      "formCategory": "Men's Woven Suiting", "formComposition": "",
-      "photos": [], "photoAlt": [], "photoNote": ""
+      "name": "Finished Fabric Lots",
+      "short": "In stock: finished 112 × 84 at Rs 475/m and 100 × 80 at Rs 425/m, both 36s × 36s. From 100 m.",
+      "h1": "Finished Fabric Lots: 112 × 84 and 100 × 80, Ready to Dispatch",
+      "title": "Finished Fabric Lots 112×84 & 100×80 — From Rs 425/m | ENZO",
+      "desc": "Finished woven fabric in stock at ENZO Textiles, Lahore: 112 × 84 / 36s × 36s at Rs 475/m and 100 × 80 / 36s × 36s at Rs 425/m. Sold by the lot to B2B buyers.",
+      "intro": "Two finished constructions are in stock now and ship from Lahore, from 100 m, to wholesalers, garment manufacturers, buying houses and exporters. The 112 × 84 lot is also sold as Eid Wash & Wear in 11 shades. Other constructions are made to order against a written specification.",
+      "spec": [
+        [
+          "Composition",
+          "[VERIFY: fibre composition of each finished lot]"
+        ],
+        [
+          "Construction (ends × picks / counts)",
+          "112 × 84 / 36s × 36s · 100 × 80 / 36s × 36s"
+        ],
+        [
+          "Width / GSM",
+          "Width: [VERIFY: finished width of each lot]. GSM: on request"
+        ],
+        [
+          "Finish / state",
+          "Dyed and finished [VERIFY: finish type and shades]"
+        ],
+        [
+          "Ready stock",
+          "Part of approx. 20,000 m finished stock [VERIFY: metres per lot]"
+        ],
+        [
+          "Price (finished)",
+          "112 × 84: Rs 475 / m · 100 × 80: Rs 425 / m. Tax, freight and price validity confirmed in the quotation"
+        ],
+        [
+          "MOQ",
+          "From 100 m"
+        ],
+        [
+          "Applications",
+          "Men's unstitched suiting; uniform and formal-wear programmes"
+        ]
+      ],
+      "formCategory": "Finished fabric lot",
+      "formComposition": "",
+      "photos": [],
+      "photoAlt": [],
+      "photoNote": ""
     },
     {
-      "slug": "custom-greige-dyed-woven",
-      "name": "Custom Greige & Dyed Woven Constructions",
-      "short": "Woven to your construction: greige for your own dyeing, or dyed to shade.",
-      "h1": "Custom Greige and Dyed Woven Fabric: Woven to Your Construction",
-      "title": "Custom Greige & Dyed Woven Fabric — To Your Spec | ENZO",
-      "desc": "Custom woven fabric made to your construction: greige for your own processing, or dyed to shade through ENZO's external dyeing partners. Spec block and RFQ.",
-      "intro": "If the construction you need is not on a list, specify it. Any woven fabric can be easily produced, with an independent final inspection before dispatch. The specification you send drives the quote.",
-      "composition": "As specified by the buyer (PV and cotton-blend woven constructions are ENZO's core). Composition:",
-      "yarnCount": "Buyer-specified warp and weft counts (examples ENZO weaves: 36/1, 37/1, 26/1 PV). Per order:",
-      "weave": "Buyer-specified EPI × PPI and weave, checked with the GSM calculator and the fabric construction calculator before sampling:",
-      "width": "VERIFY", "gsm": "Calculated from your construction (see the GSM calculator), then confirmed on a sample.", "finish": "VERIFY",
-      "applications": "Suiting and other woven end uses, as specified by the buyer.",
-      "moq": "VERIFY",
-      "custom": "Everything: composition, counts, EPI × PPI, weave, width, greige or dyed, shade and finish.",
-      "formCategory": "Custom Greige & Dyed Woven Constructions", "formComposition": "",
-      "photos": [], "photoAlt": [], "photoNote": ""
+      "slug": "pv-suiting-fabrics",
+      "name": "PV Suiting Fabric",
+      "short": "Polyester-viscose suiting, available from 25 December 2026. Book now.",
+      "h1": "PV Suiting Fabric: Polyester-Viscose, Available from 25 December 2026",
+      "title": "PV Suiting Fabric — Available from 25 Dec 2026 | ENZO Textiles",
+      "desc": "Polyester-viscose (PV) suiting fabric from ENZO Textiles, Lahore, available from 25 December 2026. Send your quantity now to book against the first lots.",
+      "intro": "ENZO's PV qualities are available from 25 December 2026. Send quantities and target specifications now to book against the first lots, or order a custom PV construction against a written specification.",
+      "spec": [
+        [
+          "Composition",
+          "Polyester / viscose (PV). Ratio: [VERIFY: PV blend ratio per quality]"
+        ],
+        [
+          "Count / construction",
+          "PV counts ENZO weaves: 36/1, 37/1, 26/1. Constructions: [VERIFY: PV constructions in the 25 Dec lots]"
+        ],
+        [
+          "Width / GSM",
+          "Width: [VERIFY: PV finished width]. GSM: on request"
+        ],
+        [
+          "Finish / state",
+          "[VERIFY: greige, finished, or both]"
+        ],
+        [
+          "Availability",
+          "From 25 December 2026"
+        ],
+        [
+          "Price",
+          "To be announced with the 25 December lots"
+        ],
+        [
+          "MOQ",
+          "[VERIFY: minimum per shade]"
+        ],
+        [
+          "Applications",
+          "Men's unstitched suiting; uniform and formal-wear programmes"
+        ]
+      ],
+      "formCategory": "PV suiting (from 25 Dec 2026)",
+      "formComposition": "Polyester/Viscose (PV)",
+      "photos": [
+        "assets/products/pv-suiting/pv-teal.webp",
+        "assets/products/pv-suiting/pv-navy.webp",
+        "assets/products/pv-suiting/pv-royal-blue.webp"
+      ],
+      "photoAlt": [
+        "PV suiting fabric in teal",
+        "PV suiting fabric in navy",
+        "PV suiting fabric in royal blue"
+      ],
+      "photoNote": "PV fabric, ENZO."
+    },
+    {
+      "slug": "yarn",
+      "name": "Spun Yarn",
+      "short": "Yarn produced to any specification, in bulk. Approx. 200 bags in stock.",
+      "h1": "Spun Yarn: Produced to Any Specification, in Bulk",
+      "title": "Spun Yarn — Made to Any Spec, Bulk Supply | ENZO Textiles",
+      "desc": "Spun yarn from ENZO Textiles, Lahore, produced to any count, blend and ply in bulk quantities, plus approx. 200 bags in stock. For weavers and yarn traders.",
+      "intro": "ENZO produces yarn to any specification, in bulk quantities, alongside its fabric manufacturing. Approx. 200 bags are in stock. Every lot is quoted with its count, blend and bag weight.",
+      "spec": [
+        [
+          "Composition",
+          "Any blend, to your specification"
+        ],
+        [
+          "Count",
+          "Any count, to your specification"
+        ],
+        [
+          "Spinning system / ply",
+          "To your specification"
+        ],
+        [
+          "Packing",
+          "[VERIFY: bag weight and cones per bag]"
+        ],
+        [
+          "Ready stock",
+          "approx. 200 bags [VERIFY: counts and blends in stock]"
+        ],
+        [
+          "MOQ",
+          "[VERIFY: minimum order for made-to-spec yarn]"
+        ],
+        [
+          "Pricing",
+          "Quoted per kg or per bag for the spec and quantity"
+        ]
+      ],
+      "formCategory": "Spun yarn",
+      "formComposition": "",
+      "photos": [],
+      "photoAlt": [],
+      "photoNote": ""
+    },
+    {
+      "slug": "staple-fibre",
+      "name": "Staple Fibre",
+      "short": "Staple fibre supplied by the bale to spinning mills and yarn traders.",
+      "h1": "Staple Fibre: Wholesale Supply for Spinning Mills and Traders",
+      "title": "Staple Fibre — Wholesale Supply, Lahore | ENZO Textiles",
+      "desc": "Staple fibre supplied wholesale by ENZO Textiles, Lahore, to spinning mills and yarn traders. Fibre type, denier, cut length and lot availability on request.",
+      "intro": "ENZO supplies staple fibre to spinning mills and yarn traders. Each lot is quoted with its fibre type, denier, cut length and quantity.",
+      "spec": [
+        [
+          "Composition",
+          "[VERIFY: fibre type(s) supplied: viscose, polyester or other]"
+        ],
+        [
+          "Denier / cut length",
+          "[VERIFY: denier range and cut length per lot]"
+        ],
+        [
+          "Grade / lustre",
+          "[VERIFY: grade and lustre]"
+        ],
+        [
+          "State",
+          "Raw staple fibre, baled"
+        ],
+        [
+          "Ready stock",
+          "[VERIFY: quantity in stock and bale weight]"
+        ],
+        [
+          "MOQ",
+          "[VERIFY: minimum order, in bales or kg]"
+        ],
+        [
+          "Pricing",
+          "Quoted per kg for the lot and quantity"
+        ]
+      ],
+      "formCategory": "Staple fibre",
+      "formComposition": "",
+      "photos": [],
+      "photoAlt": [],
+      "photoNote": ""
     }
   ]
 }

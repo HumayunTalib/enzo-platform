@@ -50,3 +50,17 @@ For each of PV Suiting Fabrics, Men's Woven Suiting and Custom Greige & Dyed Wov
 
 ## 8. Git
 This work was done on branch `feat/b2b-seo-transformation` in the build environment. In GitHub Desktop, create the same branch name (Current Branch → New Branch) before committing the synced files, then open a pull request into `main`.
+
+## 9. Dec 2026 B2B revamp: [VERIFY: …] placeholders (visible on the page until filled)
+Find them all: `grep -rn "\[VERIFY:" --include=*.html --include=*.json . | grep -v dist/`. Fill values in `data/b2b-products.json` (product pages) or `index.html` / `about.html`, then run `node build.js`.
+Confirmed by owner 2026-12-09 and now live in the data: cotton greige 102×84/60s×60s 64in (7,800 m, Rs 290/m) and 90×76/52s×52s 61in (18,000 m, Rs 250/m); finished lots 112×84/36s×36s (Rs 475/m) and 100×80/36s×36s (Rs 425/m); PV from 25 Dec 2026; Incoterms FOB and EXW; yarn produced to any spec.
+Also confirmed 2026-12-09: Eid 112×84 is the finished 112×84 lot (Rs 475/m); greige MOQ 12,000 m; finished stock from 100 m; GSM not available yet (shown as "on request"); upcoming lot rates TBD; FOB port Karachi.
+- [ ] Finished lots: composition; finished width; finish type and shades; metres per lot
+- [ ] PV (25 Dec): blend ratio; constructions; width; greige or finished; MOQ; price (TBD)
+- [ ] Eid 112×84: fibre composition (same as the finished 112×84 lot)
+- [ ] GSM for every quality, when available (replace "on request")
+- [ ] Yarn: bag weight; counts/blends in the 200 bags; MOQ for made-to-spec yarn
+- [ ] Fibre: type; denier and cut length; grade; stock; MOQ
+- [ ] International buyers: export documents ENZO can supply
+- [ ] About: which yarn-supplier certificates are current and can be shown to buyers
+- [ ] Finished stock total (approx. 20,000 m) is still from the earlier brief: confirm
