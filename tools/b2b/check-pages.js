@@ -5,6 +5,7 @@ for (let i = pages.length - 1; i >= 0; i--) { const p = pages[i].path.replace(/^
 let bad = 0; const titles = new Set();
 pages.forEach(pg => {
   const f = pg.path + 'index.html', h = fs.readFileSync(f, 'utf8'), e = m => { console.log('FAIL', pg.path, m); bad++; };
+  if (/http-equiv="refresh"/.test(h)) return; // redirect stub for a retired URL (e.g. the old Eid product page)
   if ((h.match(/<h1[ >]/g) || []).length !== 1) e('h1 count ' + (h.match(/<h1[ >]/g) || []).length);
   [...h.matchAll(/<img\b[^>]*>/g)].forEach(m => { if (!/\balt="/.test(m[0])) e('img without alt'); });
   if (!/<link rel="canonical" href="https:\/\/enzolhr\.com\/[^"]*">/.test(h)) e('canonical');

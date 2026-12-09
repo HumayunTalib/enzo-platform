@@ -3,7 +3,7 @@
   "stockSummary": {
     "greige": "25,800 m",
     "finished": "approx. 20,000 m",
-    "yarn": "approx. 200 bags",
+    "yarn": "Fancy yarn incl. Twira Series",
     "fibre": "[VERIFY: fibre quantity in stock]"
   },
   "categories": [
@@ -66,7 +66,7 @@
       "h1": "Finished Fabric Lots: 112 × 84 and 100 × 80, Ready to Dispatch",
       "title": "Finished Fabric Lots 112×84 & 100×80 — From Rs 425/m | ENZO",
       "desc": "Finished woven fabric in stock at ENZO Textiles, Lahore: 112 × 84 / 36s × 36s at Rs 475/m and 100 × 80 / 36s × 36s at Rs 425/m. Sold by the lot to B2B buyers.",
-      "intro": "Two finished constructions are in stock now and ship from Lahore, from 100 m, to wholesalers, garment manufacturers, buying houses and exporters. The 112 × 84 lot is also sold as Eid Wash & Wear in 11 shades. Other constructions are made to order against a written specification.",
+      "intro": "Two finished constructions are in stock now and ship from Lahore, from 100 m, to wholesalers, garment manufacturers, buying houses and exporters. Other constructions are made to order against a written specification.",
       "spec": [
         [
           "Composition",
@@ -78,7 +78,7 @@
         ],
         [
           "Width / GSM",
-          "Width: [VERIFY: finished width of each lot]. GSM: on request"
+          "Width: 54 in and wider. GSM: on request"
         ],
         [
           "Finish / state",
@@ -110,15 +110,15 @@
     {
       "slug": "pv-suiting-fabrics",
       "name": "PV Suiting Fabric",
-      "short": "Polyester-viscose suiting, available from 25 December 2026. Book now.",
+      "short": "Polyester-viscose 90:10 suiting, available from 25 December 2026. Book now.",
       "h1": "PV Suiting Fabric: Polyester-Viscose, Available from 25 December 2026",
       "title": "PV Suiting Fabric — Available from 25 Dec 2026 | ENZO Textiles",
-      "desc": "Polyester-viscose (PV) suiting fabric from ENZO Textiles, Lahore, available from 25 December 2026. Send your quantity now to book against the first lots.",
+      "desc": "Polyester-viscose (PV 90:10) suiting fabric from ENZO Textiles, Lahore, available from 25 December 2026. Send your quantity now to book against the first lots.",
       "intro": "ENZO's PV qualities are available from 25 December 2026. Send quantities and target specifications now to book against the first lots, or order a custom PV construction against a written specification.",
       "spec": [
         [
           "Composition",
-          "Polyester / viscose (PV). Ratio: [VERIFY: PV blend ratio per quality]"
+          "Polyester / viscose (PV), 90 : 10"
         ],
         [
           "Count / construction",
@@ -166,31 +166,31 @@
     {
       "slug": "yarn",
       "name": "Spun Yarn",
-      "short": "Yarn produced to any specification, in bulk. Approx. 200 bags in stock.",
-      "h1": "Spun Yarn: Produced to Any Specification, in Bulk",
-      "title": "Spun Yarn — Made to Any Spec, Bulk Supply | ENZO Textiles",
-      "desc": "Spun yarn from ENZO Textiles, Lahore, produced to any count, blend and ply in bulk quantities, plus approx. 200 bags in stock. For weavers and yarn traders.",
-      "intro": "ENZO produces yarn to any specification, in bulk quantities, alongside its fabric manufacturing. Approx. 200 bags are in stock. Every lot is quoted with its count, blend and bag weight.",
+      "short": "Spun at ENZO's own facility, made to any spec. Fancy yarn in stock, including the Twira Series.",
+      "h1": "Spun Yarn: Made to Any Specification, Fancy Yarn in Stock",
+      "title": "Spun Yarn — Made to Spec, Twira Fancy Yarn in Stock | ENZO",
+      "desc": "Yarn spun at ENZO Textiles' own facility in Pakistan, made to any count and blend in bulk. Fancy yarn in stock, including the Twira Series. For weavers and traders.",
+      "intro": "Most of the fabric ENZO weaves is spun first at ENZO's own facility. The same spinning supplies yarn to outside buyers: made to any specification in bulk, or from stock. Fancy yarn is in stock now, including the Twira Series.",
       "spec": [
         [
           "Composition",
           "Any blend, to your specification"
         ],
         [
-          "Count",
-          "Any count, to your specification"
+          "Count / ply",
+          "Any count and ply, to your specification"
         ],
         [
-          "Spinning system / ply",
-          "To your specification"
+          "Source",
+          "Spun at ENZO's own facility; the same yarn goes into ENZO fabric"
+        ],
+        [
+          "In stock",
+          "Fancy yarn, including the Twira Series (taupe, sand and natural shades shown). [VERIFY: counts, blend and bags per shade]"
         ],
         [
           "Packing",
           "[VERIFY: bag weight and cones per bag]"
-        ],
-        [
-          "Ready stock",
-          "approx. 200 bags [VERIFY: counts and blends in stock]"
         ],
         [
           "MOQ",
@@ -203,9 +203,17 @@
       ],
       "formCategory": "Spun yarn",
       "formComposition": "",
-      "photos": [],
-      "photoAlt": [],
-      "photoNote": ""
+      "photos": [
+        "assets/products/yarn/twira-taupe.webp",
+        "assets/products/yarn/twira-sand.webp",
+        "assets/products/yarn/twira-natural.webp"
+      ],
+      "photoAlt": [
+        "Twira Series fancy yarn cone, taupe shade, close-up of the winding",
+        "Twira Series fancy yarn cone, sand shade, close-up of the winding",
+        "Twira Series fancy yarn cone, natural shade, close-up of the winding"
+      ],
+      "photoNote": "Twira Series fancy yarn from ENZO stock. Shades vary by screen; ask for a cone sample."
     },
     {
       "slug": "staple-fibre",
