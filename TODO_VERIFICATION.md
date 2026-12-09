@@ -64,8 +64,8 @@ Also confirmed: finished finish normal; PV any construction, 60–64 in, MOQ 12,
 - [ ] Finished stock total (approx. 20,000 m) is still from the earlier brief: confirm
 
 ## 10. Before re-adding (removed at go-live, 2026-12-09)
-- [ ] Company profile PDF (`assets/enzo-company-profile.pdf`) is out of date (old qualities, "own mill", retail by the piece). Download link removed from About; rebuild from `docs/company-profile/` before linking again.
-- [ ] Staple fibre page removed until fibre type, denier, cut length, grade, stock and MOQ are known. Fibre stays as an RFQ option.
+- [x] Company profile PDF rebuilt 2026-12-09 with current stock, prices and terms; linked again from About. Rebuild after price changes: `FONTS_DIR=<node_modules with @fontsource/inter and @fontsource/cormorant-garamond> node tools/build-profile.js`.
+- [ ] Fibre: type is flax (RFQ option, yarn page, profile). A fibre page needs staple length, grade, stock and MOQ first.
 - [x] Filled 2026-12-09: finished lots PV 85:15; 50,000 m + 10,000 m PV 112×84; Twira 10 bags/shade, 100 lb net, 40 cones/bag; yarn made-to-spec MOQ 200 bags.
 - [ ] Home metric shows 60,000 m (50,000 + 10,000): correct it if the 10,000 m is already inside the 50,000 m.
 - [ ] Bots: robots.txt blocks SEO-tool crawlers and scrapers that obey it. Bots that ignore robots.txt can only be stopped in front of GitHub Pages (e.g. Cloudflare free plan, Bot Fight Mode). Turn on reCAPTCHA in the Formspree dashboard if spam enquiries continue.
