@@ -2,7 +2,7 @@
   "_note": "Single source for the product spec blocks. Any value not confirmed by ENZO is written as [VERIFY: what is needed] and renders as a visible placeholder. Replace the token with the real figure; never with a guess. Spec rows render in order: label, value. Priority: fabric manufacturing first; yarn and fibre are secondary and listed last. Availability and prices confirmed by the owner 2026-12-09.",
   "stockSummary": {
     "greige": "25,800 m",
-    "finished": "approx. 20,000 m",
+    "finished": "50,000 m, plus 10,000 m of PV 112 × 84",
     "yarn": "Fancy yarn incl. Twira Series"
   },
   "categories": [
@@ -61,15 +61,15 @@
     {
       "slug": "mens-woven-suiting",
       "name": "Finished Fabric Lots",
-      "short": "In stock: finished 112 × 84 at Rs 475/m and 100 × 80 at Rs 425/m, both 36s × 36s. From 100 m.",
+      "short": "In stock: PV 85:15 finished, 112 × 84 at Rs 475/m and 100 × 80 at Rs 425/m. 50,000 m+, from 100 m.",
       "h1": "Finished Fabric Lots: 112 × 84 and 100 × 80, Ready to Dispatch",
       "title": "Finished Fabric Lots 112×84 & 100×80 — From Rs 425/m | ENZO",
-      "desc": "Finished woven fabric in stock at ENZO Textiles, Lahore: 112 × 84 / 36s × 36s at Rs 475/m and 100 × 80 / 36s × 36s at Rs 425/m. Sold by the lot to B2B buyers.",
+      "desc": "Finished PV 85:15 woven fabric in stock at ENZO Textiles, Lahore: 112 × 84 / 36s × 36s at Rs 475/m and 100 × 80 at Rs 425/m. 50,000 m+, from 100 m.",
       "intro": "Two finished constructions are in stock now and ship from Lahore, from 100 m, to wholesalers, garment manufacturers, buying houses and exporters. Other constructions are made to order against a written specification.",
       "spec": [
         [
           "Composition",
-          "Sent with the lot list and confirmed in the quotation"
+          "PV: polyester / viscose 85 : 15"
         ],
         [
           "Construction (ends × picks / counts)",
@@ -85,7 +85,7 @@
         ],
         [
           "Ready stock",
-          "Part of approx. 20,000 m finished stock. Lot list with metres on request"
+          "50,000 m in total, plus an additional 10,000 m of PV 112 × 84. Lot list on request"
         ],
         [
           "Price (finished)",
@@ -109,11 +109,11 @@
     {
       "slug": "pv-suiting-fabrics",
       "name": "PV Suiting Fabric",
-      "short": "Polyester-viscose 90:10 suiting, available from 25 December 2026. Book now.",
+      "short": "New PV 90:10 qualities from 25 December 2026. PV 85:15 finished lots in stock now.",
       "h1": "PV Suiting Fabric: Polyester-Viscose, Available from 25 December 2026",
       "title": "PV Suiting Fabric — Available from 25 Dec 2026 | ENZO Textiles",
       "desc": "Polyester-viscose (PV 90:10) suiting fabric from ENZO Textiles, Lahore, available from 25 December 2026. Send your quantity now to book against the first lots.",
-      "intro": "ENZO's PV qualities are available from 25 December 2026. Send quantities and target specifications now to book against the first lots, or order a custom PV construction against a written specification.",
+      "intro": "New PV 90:10 qualities are available from 25 December 2026: send quantities now to book against the first lots, or order any PV construction to your specification. PV 85:15 finished lots are in stock today (see Finished Fabric Lots).",
       "spec": [
         [
           "Composition",
@@ -185,15 +185,15 @@
         ],
         [
           "In stock",
-          "Twira Series fancy yarn: 40/1, poly-acrylic blend (taupe, sand and natural shades shown)"
+          "Twira Series fancy yarn: 40/1, poly-acrylic blend. 10 bags per shade (taupe, sand and natural shown)"
         ],
         [
           "Packing",
-          "Bag weight and cones per bag quoted per lot"
+          "100 lb net per bag, 40 cones per bag"
         ],
         [
           "MOQ",
-          "Quoted per spec and quantity"
+          "Made to spec: 200 bags. Twira stock: per bag"
         ],
         [
           "Pricing",
