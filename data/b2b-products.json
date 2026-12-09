@@ -3,8 +3,7 @@
   "stockSummary": {
     "greige": "25,800 m",
     "finished": "approx. 20,000 m",
-    "yarn": "Fancy yarn incl. Twira Series",
-    "fibre": "[VERIFY: fibre quantity in stock]"
+    "yarn": "Fancy yarn incl. Twira Series"
   },
   "categories": [
     {
@@ -70,7 +69,7 @@
       "spec": [
         [
           "Composition",
-          "[VERIFY: fibre composition of each finished lot]"
+          "Sent with the lot list and confirmed in the quotation"
         ],
         [
           "Construction (ends × picks / counts)",
@@ -86,7 +85,7 @@
         ],
         [
           "Ready stock",
-          "Part of approx. 20,000 m finished stock [VERIFY: metres per lot]"
+          "Part of approx. 20,000 m finished stock. Lot list with metres on request"
         ],
         [
           "Price (finished)",
@@ -170,7 +169,7 @@
       "h1": "Spun Yarn: Made to Any Specification, Fancy Yarn in Stock",
       "title": "Spun Yarn — Made to Spec, Twira Fancy Yarn in Stock | ENZO",
       "desc": "Yarn spun at ENZO Textiles' own facility in Pakistan, made to any count and blend in bulk. Fancy yarn in stock, including the Twira Series. For weavers and traders.",
-      "intro": "Most of the fabric ENZO weaves is spun first at ENZO's own facility. The same spinning supplies yarn to outside buyers: made to any specification in bulk, or from stock. Fancy yarn is in stock now, including the Twira Series (40/1, poly-acrylic).",
+      "intro": "Most of the fabric ENZO weaves is spun first at ENZO's own facility. The same spinning supplies yarn to outside buyers: made to any specification in bulk, or from stock. Fancy yarn is in stock now, including the Twira Series (40/1, poly-acrylic). Staple fibre is also supplied by the lot on request.",
       "spec": [
         [
           "Composition",
@@ -186,15 +185,15 @@
         ],
         [
           "In stock",
-          "Twira Series fancy yarn: 40/1, poly-acrylic blend (taupe, sand and natural shades shown). [VERIFY: bags per shade]"
+          "Twira Series fancy yarn: 40/1, poly-acrylic blend (taupe, sand and natural shades shown)"
         ],
         [
           "Packing",
-          "[VERIFY: bag weight and cones per bag]"
+          "Bag weight and cones per bag quoted per lot"
         ],
         [
           "MOQ",
-          "[VERIFY: minimum order for made-to-spec yarn]"
+          "Quoted per spec and quantity"
         ],
         [
           "Pricing",
@@ -214,50 +213,6 @@
         "Twira Series 40/1 poly-acrylic fancy yarn cone, natural shade, close-up of the winding"
       ],
       "photoNote": "Twira Series fancy yarn from ENZO stock. Shades vary by screen; ask for a cone sample."
-    },
-    {
-      "slug": "staple-fibre",
-      "name": "Staple Fibre",
-      "short": "Staple fibre supplied by the bale to spinning mills and yarn traders.",
-      "h1": "Staple Fibre: Wholesale Supply for Spinning Mills and Traders",
-      "title": "Staple Fibre — Wholesale Supply, Lahore | ENZO Textiles",
-      "desc": "Staple fibre supplied wholesale by ENZO Textiles, Lahore, to spinning mills and yarn traders. Fibre type, denier, cut length and lot availability on request.",
-      "intro": "ENZO supplies staple fibre to spinning mills and yarn traders. Each lot is quoted with its fibre type, denier, cut length and quantity.",
-      "spec": [
-        [
-          "Composition",
-          "[VERIFY: fibre type(s) supplied: viscose, polyester or other]"
-        ],
-        [
-          "Denier / cut length",
-          "[VERIFY: denier range and cut length per lot]"
-        ],
-        [
-          "Grade / lustre",
-          "[VERIFY: grade and lustre]"
-        ],
-        [
-          "State",
-          "Raw staple fibre, baled"
-        ],
-        [
-          "Ready stock",
-          "[VERIFY: quantity in stock and bale weight]"
-        ],
-        [
-          "MOQ",
-          "[VERIFY: minimum order, in bales or kg]"
-        ],
-        [
-          "Pricing",
-          "Quoted per kg for the lot and quantity"
-        ]
-      ],
-      "formCategory": "Staple fibre",
-      "formComposition": "",
-      "photos": [],
-      "photoAlt": [],
-      "photoNote": ""
     }
   ]
 }

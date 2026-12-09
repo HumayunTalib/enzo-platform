@@ -62,3 +62,9 @@ Also confirmed: finished finish normal; PV any construction, 60–64 in, MOQ 12,
 - [ ] GSM for every quality, when available (replace "on request")
 - [ ] Fibre: type; denier and cut length; grade; stock; MOQ
 - [ ] Finished stock total (approx. 20,000 m) is still from the earlier brief: confirm
+
+## 10. Before re-adding (removed at go-live, 2026-12-09)
+- [ ] Company profile PDF (`assets/enzo-company-profile.pdf`) is out of date (old qualities, "own mill", retail by the piece). Download link removed from About; rebuild from `docs/company-profile/` before linking again.
+- [ ] Staple fibre page removed until fibre type, denier, cut length, grade, stock and MOQ are known. Fibre stays as an RFQ option.
+- [ ] Placeholders replaced with "on request" wording at go-live: finished-lot composition and metres per lot; Twira bags per shade; yarn packing and MOQ. Put real figures in `data/b2b-products.json` when known.
+- [ ] Bots: robots.txt blocks SEO-tool crawlers and scrapers that obey it. Bots that ignore robots.txt can only be stopped in front of GitHub Pages (e.g. Cloudflare free plan, Bot Fight Mode). Turn on reCAPTCHA in the Formspree dashboard if spam enquiries continue.

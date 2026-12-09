@@ -1,5 +1,30 @@
+# Search engines and AI answer engines that send buyers: allowed.
 User-agent: *
 Allow: /
 Disallow: /queue/
+Disallow: /tools/b2b/
+Disallow: /docs/
+Disallow: /content/
+
+# SEO-tool crawlers and bulk scrapers: no buyers come from these, they only add load and junk traffic.
+User-agent: AhrefsBot
+User-agent: SemrushBot
+User-agent: MJ12bot
+User-agent: DotBot
+User-agent: BLEXBot
+User-agent: DataForSeoBot
+User-agent: serpstatbot
+User-agent: Barkrowler
+User-agent: SeekportBot
+User-agent: PetalBot
+User-agent: Bytespider
+User-agent: CCBot
+User-agent: ImagesiftBot
+User-agent: Amazonbot
+User-agent: meta-externalagent
+User-agent: MegaIndex
+User-agent: Sogou web spider
+User-agent: ZoominfoBot
+Disallow: /
 
 Sitemap: https://enzolhr.com/sitemap.xml

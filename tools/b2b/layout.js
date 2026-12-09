@@ -28,7 +28,7 @@ function waBtn(base, label, extra, spec, cls) {
 }
 function rfqBtn(base, label, qs, cls) { return '<a class="btn ' + (cls || 'btn-primary') + '" href="' + base + 'quote/' + (qs ? '?' + qs : '') + '" data-track="rfq_cta_clicked" data-track-label="' + attr(label || 'Request a quote') + '">' + esc(label || 'Request a quote') + '</a>'; }
 function ctaBand(base, h, p, qs, spec) {
-  return '<section class="b2-cta"><div class="container"><h2>' + h + '</h2><p>' + p + '</p><div class="b2-actions">' + rfqBtn(base, 'Request a quote', qs, 'btn-invert') + waBtn(base, 'Discuss specs on WhatsApp', '', spec, 'btn-ghost-light') + '</div></div></section>';
+  return '<section class="b2-cta"><div class="container"><h2>' + h + '</h2><p>' + p + '</p><div class="b2-actions">' + rfqBtn(base, 'Request a quote', qs, 'btn-invert') + waBtn(base, 'Get a price on WhatsApp', '', spec, 'btn-ghost-light') + '</div></div></section>';
 }
 function faqHTML(list) { return '<div class="b2-faq">' + list.map(q => '<details><summary>' + esc(q[0]) + '</summary><p>' + esc(q[1]) + '</p></details>').join('') + '</div>'; }
 function faqLD(list) { return { '@type': 'FAQPage', mainEntity: list.map(q => ({ '@type': 'Question', name: q[0], acceptedAnswer: { '@type': 'Answer', text: q[1] } })) }; }
