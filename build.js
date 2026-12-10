@@ -64,7 +64,7 @@ console.log('generated → js/config.js');
 // <!--/#name--> markers on each page. The markup emitted is byte-for-byte what
 // was there before; {{BASE}} resolves the ../ that journal pages need, and the
 // header keeps whatever class the page already carried (is-static / over-hero).
-var CSS_V = 15;   // bump when output.css changes shape; also set CSS_V in tools/b2b/layout.js
+var CSS_V = 16;   // bump when output.css changes shape; also set CSS_V in tools/b2b/layout.js
 function syncPartials() {
   var names = ['header', 'mobile-nav', 'footer'];
   var parts = {};

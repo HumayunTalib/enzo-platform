@@ -3,7 +3,7 @@ const fs = require('fs');
 const SITE = 'https://enzolhr.com';
 const ORG = { '@type': 'Organization', '@id': SITE + '/#organization', name: 'ENZO Textiles', url: SITE + '/' };
 const CSP = (fs.readFileSync('about.html', 'utf8').match(/Content-Security-Policy" content="([^"]*)"/) || [])[1];
-const CSS_V = 15;
+const CSS_V = 16;
 const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const attr = esc;
 /* Unconfirmed facts render as a visible [VERIFY: …] placeholder. Fill the real value in data/b2b-products.json
