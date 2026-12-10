@@ -102,9 +102,17 @@
       ],
       "formCategory": "Finished fabric lot",
       "formComposition": "",
-      "photos": [],
-      "photoAlt": [],
-      "photoNote": ""
+      "photos": [
+        "assets/products/eid-112x84/eid-112x84-photo.webp",
+        "assets/products/eid-112x84/shade-01-navy-blue.webp",
+        "assets/products/eid-112x84/shade-08-olive.webp"
+      ],
+      "photoAlt": [
+        "Finished 112 × 84 fabric folded in eleven shades on a table",
+        "Finished 112 × 84 fabric, navy blue shade, close view",
+        "Finished 112 × 84 fabric, olive shade, close view"
+      ],
+      "photoNote": "Finished 112 × 84 lot from ENZO stock. Shades vary by screen; ask for a swatch before you book."
     },
     {
       "slug": "pv-suiting-fabrics",

@@ -21,9 +21,9 @@
   --navy:        #1E3585;
   --deep-navy:   #0E1640;
   --warm-white:  #FFFFFF;
-  --stone:       #EEF1FB;
+  --stone:       #F3F2EE;
   --charcoal:    #0A0A0A;
-  --slate:       #4A5578;
+  --slate:       #53565E;
   --copper:      #4F6BD8;
   --blue-500:    #4F6BD8;
   --blue-300:    #9FB0EE;
@@ -37,11 +37,11 @@
 
   /* Derived neutrals — biased warm so they sit with warm-white,
      never a pure inherited grey */
-  --line:        #D9DFF2;                 /* hairline on warm surfaces */
-  --line-strong: #B8C3E8;
+  --line:        #E3E1DB;                 /* hairline on warm surfaces */
+  --line-strong: #C9C6BE;
   --line-dark:   rgba(255,255,255,0.14);  /* hairline on navy surfaces */
   --surface:     #FFFFFF;
-  --slate-soft:  #7C89B5;
+  --slate-soft:  #868990;
 
   /* ── Spacing scale — the only permitted values ────────── */
   --s1: 8px;
@@ -61,12 +61,12 @@
 
   /* ── Geometry — editorial, not app-like ─────────────── */
   --r1: 2px;
-  --r2: 4px;
-  --r3: 6px;
+  --r2: 6px;
+  --r3: 10px;
 
   /* ── Type ───────────────────────────────────────────── */
-  --sans:  'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
-  --serif: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+  --sans:  'Hanken Grotesk', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  --serif: 'Hanken Grotesk', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
   --mono:  ui-monospace, 'SF Mono', 'JetBrains Mono', Consolas, monospace;
 
   --fs-display: clamp(2.5rem, 5.6vw, 4.25rem);
@@ -79,7 +79,8 @@
   --fs-xs:      0.8125rem;
   --fs-label:   0.6875rem;
 
-  --ease: cubic-bezier(0.4, 0, 0.2, 1);
+  --ease: cubic-bezier(.2, .8, .2, 1);
+  --ease-enter: cubic-bezier(.22, 1, .36, 1);
 }
 
 @media (min-width: 768px) {
@@ -114,9 +115,9 @@ a { color: inherit; text-decoration: none; }
 
 h1, h2, h3, h4 {
   margin: 0;
-  font-weight: 600;
-  line-height: 1.12;
-  letter-spacing: -0.02em;
+  font-weight: 500;
+  line-height: 1.1;
+  letter-spacing: -0.028em;
   text-wrap: balance;
   color: var(--charcoal);
 }
@@ -234,17 +235,20 @@ p { margin: 0; }
   justify-content: center;
   gap: var(--s1);
   font-family: var(--sans);
-  font-size: var(--fs-xs);
-  font-weight: 600;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  padding: 14px 26px;
+  font-size: 0.9375rem;
+  font-weight: 500;
+  letter-spacing: 0;
+  text-transform: none;
+  min-height: 46px;
+  padding: 12px 22px;
   border: 1px solid transparent;
   border-radius: var(--r2);
   cursor: pointer;
   white-space: nowrap;
-  transition: background-color .22s var(--ease), border-color .22s var(--ease), color .22s var(--ease);
+  transition: background-color .15s var(--ease), border-color .15s var(--ease), color .15s var(--ease), transform .15s var(--ease);
 }
+@media (hover: hover) and (pointer: fine) { .btn:hover { transform: translateY(-1px); } }
+.btn:active { transform: translateY(0) scale(.98); transition-duration: .09s; }
 
 .btn-primary   { background: var(--navy); color: var(--warm-white); border-color: var(--navy); }
 .btn-primary:hover { background: var(--deep-navy); border-color: var(--deep-navy); }
@@ -259,7 +263,7 @@ p { margin: 0; }
 .btn-ghost-light { background: transparent; color: var(--warm-white); border-color: rgba(255,255,255,0.38); }
 .btn-ghost-light:hover { border-color: var(--warm-white); background: rgba(255,255,255,0.08); }
 
-.btn-sm    { padding: 10px 18px; font-size: var(--fs-label); }
+.btn-sm    { min-height: 40px; padding: 8px 16px; font-size: var(--fs-sm); }
 .btn-block { width: 100%; }
 
 /* Quiet text link — copper only on hover */
@@ -326,10 +330,10 @@ p { margin: 0; }
 
 .nav a {
   position: relative;
-  font-size: var(--fs-sm);
+  font-size: 0.9375rem;
   font-weight: 500;
-  letter-spacing: 0.05em;
-  text-transform: uppercase;
+  letter-spacing: 0;
+  text-transform: none;
   color: var(--charcoal);
   padding: 8px 0;
   transition: color .22s var(--ease);

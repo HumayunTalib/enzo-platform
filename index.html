@@ -26,9 +26,12 @@
 <meta name="theme-color" content="#1E3585">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400..700&display=swap">
 <link rel="stylesheet" href="output.css?v=15">
-<link rel="stylesheet" href="css/home.css?v=2">
+<link rel="stylesheet" href="css/home.css?v=3">
+<meta name="page-type" content="product"><meta name="site-kind" content="other">
+<script>document.documentElement.classList.add('m-enter','mo-js');setTimeout(function(){document.documentElement.classList.add('m-enter-done')},1200);setTimeout(function(){document.documentElement.classList.add('mo-safe')},2500)</script>
+<link rel="modulepreload" href="assets/kit/moments/moments.js"><link rel="modulepreload" href="assets/kit/moments/lib.js">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -65,9 +68,9 @@
     <a href="index.html" class="brand" aria-label="ENZO Textiles — home"><img src="assets/logo/enzo-textiles.png" alt="ENZO Textiles" width="561" height="213"></a>
     <nav class="nav" aria-label="Primary">
       <a href="products/">Fabrics</a>
+      <a href="manufacturing/">Manufacturing</a>
       <a href="journal.html">Journal</a>
       <a href="about.html">About</a>
-      <a href="https://shop.enzolhr.com">Shop</a>
     </nav>
     <div class="header-actions">
       <a href="quote/" class="btn btn-primary header-cta">Request a Quote</a>
@@ -83,92 +86,86 @@
 <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile">
   <a href="index.html">Home</a>
   <a href="products/">Fabrics</a>
+  <a href="manufacturing/">Manufacturing</a>
   <a href="journal.html">Journal</a>
   <a href="about.html">About</a>
-  <a href="https://shop.enzolhr.com">Shop</a>
   <a href="quote/" class="btn btn-primary btn-block">Request a Quote</a>
 </nav>
 
 <!--/#mobile-nav-->
 
 <main id="top">
+<!-- tasteskill 2.5.1 plan (kind: product, B2B woven fabric). Palette: brand (ENZO navy #1E3585 on a warm white ground, black ink); type: Hanken Grotesk.
+     Hero: split, photograph right. Moment: pinned-chapters in #orders (how a custom order goes). Hover layer on every button, card and linked photograph. -->
+
 <!-- HERO -->
-<section class="hm-hero" aria-label="ENZO Textiles">
-  <div class="container">
-    <div class="hm-hero-grid">
-      <div>
-        <p class="hm-eyebrow reveal">Woven fabric manufacturer &middot; In stock today &middot; Lahore</p>
-        <h1 class="hm-h1 reveal">Woven fabric, <em>made to spec and held in stock.</em></h1>
-        <p class="hm-lead reveal">ENZO Textiles weaves greige and finished fabric to written specifications for garment manufacturers, mills, buying houses, exporters and traders. In stock now: cotton greige from Rs 250/m and finished lots from Rs 425/m, ready to dispatch from Lahore.</p>
-        <div class="hm-actions reveal">
-          <a href="https://wa.me/923126418414?text=Hi%20ENZO%2C%20please%20send%20today%27s%20ready-stock%20list%20with%20prices." class="hm-btn hm-btn-white" target="_blank" rel="noopener noreferrer" data-track="whatsapp_cta_clicked" data-track-label="home_hero_stock">Get today&rsquo;s stock &amp; prices</a>
-          <a href="quote/" class="hm-btn hm-btn-line" data-track="rfq_cta_clicked" data-track-label="home_hero">Request a Quote</a>
-        </div>
+<section class="hx" id="hero" data-enter aria-labelledby="hx-h">
+  <div class="container hx-grid">
+    <div class="hx-text">
+      <p class="hx-kicker"><span class="hx-dot" aria-hidden="true"></span>Woven fabric manufacturer &middot; Lahore</p>
+      <h1 id="hx-h" class="hx-h1"><span class="hx-l">Woven fabric,</span> <span class="hx-l">made to spec and</span> <span class="hx-l">held in stock.</span></h1>
+      <p class="hx-lead">ENZO Textiles weaves greige and finished fabric to written specifications for garment manufacturers, mills, buying houses, exporters and traders. Cotton greige from Rs&nbsp;250/m and finished lots from Rs&nbsp;425/m, ready to dispatch from Lahore.</p>
+      <div class="hx-actions">
+        <a href="https://wa.me/923126418414?text=Hi%20ENZO%2C%20please%20send%20today%27s%20ready-stock%20list%20with%20prices." class="btn btn-primary" target="_blank" rel="noopener noreferrer" data-track="whatsapp_cta_clicked" data-track-label="home_hero">Get today&rsquo;s stock list</a>
+        <a href="quote/" class="btn btn-secondary" data-track="rfq_cta_clicked" data-track-label="home_hero">Request a quote</a>
       </div>
-      <div class="hm-stack reveal" aria-label="Running qualities">
-        <p class="hm-chip-label hm-live"><i></i> In stock now &middot; Rs per metre</p>
-        <a href="https://wa.me/923126418414?text=Hi%20ENZO%2C%20is%20cotton%20greige%20102x84/60x60%2064in%20available%3F%20Please%20send%20the%20lot%20details." class="hm-chip" target="_blank" rel="noopener noreferrer" data-track="whatsapp_cta_clicked" data-track-label="home_chip"><div><b>Cotton greige 102&times;84</b><small>60s &times; 60s &middot; 64 in</small></div><span class="n">Rs 290</span></a>
-        <a href="https://wa.me/923126418414?text=Hi%20ENZO%2C%20is%20cotton%20greige%2090x76/52x52%2061in%20available%3F%20Please%20send%20the%20lot%20details." class="hm-chip" target="_blank" rel="noopener noreferrer" data-track="whatsapp_cta_clicked" data-track-label="home_chip"><div><b>Cotton greige 90&times;76</b><small>52s &times; 52s &middot; 61 in</small></div><span class="n">Rs 250</span></a>
-        <a href="https://wa.me/923126418414?text=Hi%20ENZO%2C%20is%20finished%20112x84/36x36%20available%3F%20Please%20send%20the%20lot%20details." class="hm-chip" target="_blank" rel="noopener noreferrer" data-track="whatsapp_cta_clicked" data-track-label="home_chip"><div><b>Finished PV 112&times;84</b><small>85:15 &middot; 36s &times; 36s</small></div><span class="n">Rs 475</span></a>
-        <a href="https://wa.me/923126418414?text=Hi%20ENZO%2C%20is%20finished%20100x80/36x36%20available%3F%20Please%20send%20the%20lot%20details." class="hm-chip" target="_blank" rel="noopener noreferrer" data-track="whatsapp_cta_clicked" data-track-label="home_chip"><div><b>Finished PV 100&times;80</b><small>85:15 &middot; 36s &times; 36s</small></div><span class="n">Rs 425</span></a>
+    </div>
+    <div class="hx-media">
+      <img src="assets/hero.webp" alt="Close view of dark navy woven fabric, showing the weave" width="1920" height="1080" fetchpriority="high">
+      <div class="hx-board" aria-label="In stock now, rupees per metre">
+        <p class="hx-board-h"><span class="hx-live" aria-hidden="true"></span>In stock now &middot; Rs per metre</p>
+        <a class="hx-row" href="https://wa.me/923126418414?text=Hi%20ENZO%2C%20is%20cotton%20greige%20102x84/60x60%2064in%20available%3F%20Please%20send%20the%20lot%20details." target="_blank" rel="noopener noreferrer" data-track="whatsapp_cta_clicked" data-track-label="home_chip_102x84"><span><b>Cotton greige 102&times;84</b><small>60s &times; 60s &middot; 64 in</small></span><em>290</em></a>
+        <a class="hx-row" href="https://wa.me/923126418414?text=Hi%20ENZO%2C%20is%20cotton%20greige%2090x76/52x52%2061in%20available%3F%20Please%20send%20the%20lot%20details." target="_blank" rel="noopener noreferrer" data-track="whatsapp_cta_clicked" data-track-label="home_chip_90x76"><span><b>Cotton greige 90&times;76</b><small>52s &times; 52s &middot; 61 in</small></span><em>250</em></a>
+        <a class="hx-row" href="https://wa.me/923126418414?text=Hi%20ENZO%2C%20is%20finished%20112x84/36x36%20available%3F%20Please%20send%20the%20lot%20details." target="_blank" rel="noopener noreferrer" data-track="whatsapp_cta_clicked" data-track-label="home_chip_112x84"><span><b>Finished PV 112&times;84</b><small>36s &times; 36s &middot; 54 in+</small></span><em>475</em></a>
+        <a class="hx-row" href="https://wa.me/923126418414?text=Hi%20ENZO%2C%20is%20finished%20100x80/36x36%20available%3F%20Please%20send%20the%20lot%20details." target="_blank" rel="noopener noreferrer" data-track="whatsapp_cta_clicked" data-track-label="home_chip_100x80"><span><b>Finished PV 100&times;80</b><small>36s &times; 36s &middot; 54 in+</small></span><em>425</em></a>
       </div>
     </div>
   </div>
-  <div class="hm-metrics">
-    <div class="container">
-      <div class="hm-metric"><b>25,800 m</b><span>Cotton greige in ready stock</span></div>
-      <div class="hm-metric"><b>60,000 m</b><span>Finished PV in stock (incl. 10,000 m of 112&times;84)</span></div>
-      <div class="hm-metric"><b>Any</b><span>Woven construction made to your spec</span></div>
-      <div class="hm-metric"><b>40/1</b><span>Twira poly-acrylic fancy yarn in stock</span></div>
-    </div>
+  <div class="container hx-facts">
+    <div><b>25,800 m</b><span>Cotton greige in ready stock</span></div>
+    <div><b>60,000 m</b><span>Finished PV in stock, incl. 10,000 m of 112&times;84</span></div>
+    <div><b>Any</b><span>Woven construction made to your spec</span></div>
+    <div><b>40/1</b><span>Twira poly-acrylic fancy yarn in stock</span></div>
   </div>
 </section>
 
-<!-- RUNNING QUALITIES -->
-<section class="hm-section on-tint" id="qualities">
-  <div class="container">
-    <div class="hm-head">
-      <div>
-        <p class="hm-eyebrow mb-2">Available now</p>
-        <h2 class="hm-h2 reveal">In stock, priced per metre.</h2>
-      </div>
-      <p class="hm-lead">Ends &times; picks per inch over warp &times; weft count. PV qualities are available from 25 December 2026. Full spec blocks are on the <a href="products/" style="text-decoration:underline">product pages</a>.</p>
+<!-- RUNNING QUALITIES: a price board -->
+<section class="hs hs-stone" id="qualities" aria-labelledby="q-h">
+  <div class="container hq-grid">
+    <div class="hq-head">
+      <h2 id="q-h" class="hs-h2">In stock, priced per metre</h2>
+      <p class="hs-lead">Ends &times; picks per inch over warp &times; weft count. PV qualities are available from 25 December 2026. Full spec blocks are on the <a class="hs-link" href="products/">product pages</a>.</p>
+      <figure class="hq-photo m-zoom"><img src="assets/products/eid-112x84/eid-112x84-photo.webp" alt="Folded finished fabric in eleven shades, laid out on a table" width="1280" height="963" loading="lazy" decoding="async"></figure>
     </div>
-    <div class="hm-cards">
-      <article class="hm-card reveal">
-        <div class="hm-weave w-cotton" role="img" aria-label="Cotton greige 102x84 weave pattern"><span class="hm-tag">Greige</span></div>
-        <div class="hm-card-body">
-          <h3>Cotton greige 102&times;84</h3>
-          <div class="hm-spec"><b>Rs 290</b><small>Per metre, greige</small></div>
-          <p>Cotton greige, 102 &times; 84 over 60s &times; 60s, 64 in wide. 7,800 m in stock.</p>
-          <div class="hm-card-links">
-            <a href="#contact" data-quality="Cotton greige 102×84 64in">Quote this quality</a>
-            <a href="https://wa.me/923126418414?text=Hi%20ENZO%2C%20is%20cotton%20greige%20102x84/60x60%2064in%20available%20in%20stock%3F" target="_blank" rel="noopener noreferrer">Check stock</a>
-          </div>
+    <div class="hq-board" role="list">
+      <article class="hq-item" role="listitem">
+        <div class="hq-top"><span class="hq-tag">Greige</span><span class="hq-stock">7,800 m in stock</span></div>
+        <h3>Cotton greige 102&times;84</h3>
+        <p class="hq-spec">102 &times; 84 over 60s &times; 60s &middot; 64 in wide</p>
+        <p class="hq-price"><b>Rs 290</b><small>per metre</small></p>
+        <div class="hq-links">
+          <a href="#contact" class="btn btn-primary btn-sm" data-quality="Cotton greige 102×84 64in">Quote this quality</a>
+          <a href="https://wa.me/923126418414?text=Hi%20ENZO%2C%20is%20cotton%20greige%20102x84/60x60%2064in%20available%20in%20stock%3F" class="hs-link" target="_blank" rel="noopener noreferrer">Check stock on WhatsApp</a>
         </div>
       </article>
-      <article class="hm-card reveal">
-        <div class="hm-weave w-linen" role="img" aria-label="Cotton greige 90x76 weave pattern"><span class="hm-tag">Greige</span></div>
-        <div class="hm-card-body">
-          <h3>Cotton greige 90&times;76</h3>
-          <div class="hm-spec"><b>Rs 250</b><small>Per metre, greige</small></div>
-          <p>Cotton greige, 90 &times; 76 over 52s &times; 52s, 61 in wide. 18,000 m in stock.</p>
-          <div class="hm-card-links">
-            <a href="#contact" data-quality="Cotton greige 90×76 61in">Quote this quality</a>
-            <a href="https://wa.me/923126418414?text=Hi%20ENZO%2C%20is%20cotton%20greige%2090x76/52x52%2061in%20available%20in%20stock%3F" target="_blank" rel="noopener noreferrer">Check stock</a>
-          </div>
+      <article class="hq-item" role="listitem">
+        <div class="hq-top"><span class="hq-tag">Greige</span><span class="hq-stock">18,000 m in stock</span></div>
+        <h3>Cotton greige 90&times;76</h3>
+        <p class="hq-spec">90 &times; 76 over 52s &times; 52s &middot; 61 in wide</p>
+        <p class="hq-price"><b>Rs 250</b><small>per metre</small></p>
+        <div class="hq-links">
+          <a href="#contact" class="btn btn-primary btn-sm" data-quality="Cotton greige 90×76 61in">Quote this quality</a>
+          <a href="https://wa.me/923126418414?text=Hi%20ENZO%2C%20is%20cotton%20greige%2090x76/52x52%2061in%20available%20in%20stock%3F" class="hs-link" target="_blank" rel="noopener noreferrer">Check stock on WhatsApp</a>
         </div>
       </article>
-      <article class="hm-card reveal">
-        <div class="hm-weave w-pv" role="img" aria-label="Finished lots, 36s x 36s weave pattern"><span class="hm-tag">Finished</span></div>
-        <div class="hm-card-body">
-          <h3>Finished lots, 36s &times; 36s</h3>
-          <div class="hm-spec"><b>Rs 425+</b><small>Per metre, finished</small></div>
-          <p>PV 85:15. 112 &times; 84 at Rs 475/m and 100 &times; 80 at Rs 425/m, from 100 m. 54 in and wider.</p>
-          <div class="hm-card-links">
-            <a href="#contact" data-quality="Finished lot 112×84 / 100×80">Quote this quality</a>
-            <a href="https://wa.me/923126418414?text=Hi%20ENZO%2C%20is%20finished%20112x84%20or%20100x80%20%2836x36%29%20available%20in%20stock%3F" target="_blank" rel="noopener noreferrer">Check stock</a>
-          </div>
+      <article class="hq-item" role="listitem">
+        <div class="hq-top"><span class="hq-tag hq-tag-f">Finished</span><span class="hq-stock">From 100 m</span></div>
+        <h3>Finished lots, 36s &times; 36s</h3>
+        <p class="hq-spec">PV 85:15 &middot; 112 &times; 84 at Rs 475/m, 100 &times; 80 at Rs 425/m &middot; 54 in and wider</p>
+        <p class="hq-price"><b>Rs 425+</b><small>per metre</small></p>
+        <div class="hq-links">
+          <a href="#contact" class="btn btn-primary btn-sm" data-quality="Finished lot 112×84 / 100×80">Quote this quality</a>
+          <a href="https://wa.me/923126418414?text=Hi%20ENZO%2C%20is%20finished%20112x84%20or%20100x80%20%2836x36%29%20available%20in%20stock%3F" class="hs-link" target="_blank" rel="noopener noreferrer">Check stock on WhatsApp</a>
         </div>
       </article>
     </div>
@@ -176,146 +173,142 @@
 </section>
 
 <!-- PRODUCTS -->
-<section class="b2-sec" id="products">
+<section class="hs" id="products" aria-labelledby="p-h">
   <div class="container">
-    <p class="hm-eyebrow mb-2">Products</p>
-    <h2>What you can order today.</h2>
-    <div class="b2-grid c3" style="margin-top:var(--s4)">
-      <a class="b2-card" href="products/custom-greige-dyed-woven/"><h3>Greige Cotton Fabric</h3><p>In stock: 102 &times; 84 at Rs 290/m and 90 &times; 76 at Rs 250/m. Other constructions woven to spec.</p><span class="more">View specification &rarr;</span></a>
-      <a class="b2-card" href="products/mens-woven-suiting/"><h3>Finished Fabric Lots</h3><p>PV 85:15 in stock: 112 &times; 84 at Rs 475/m and 100 &times; 80 at Rs 425/m, from 100 m.</p><span class="more">View specification &rarr;</span></a>
-      <a class="b2-card" href="products/pv-suiting-fabrics/"><h3>PV Suiting</h3><p>New PV 90:10 qualities from 25 December 2026. Book quantities now.</p><span class="more">View specification &rarr;</span></a>
-      <a class="b2-card" href="manufacturing/"><h3>Custom Constructions</h3><p>Any woven construction to your spec. Greige from 12,000 m, dyed through our dyeing partners.</p><span class="more">How it works &rarr;</span></a>
-      <a class="b2-card" href="products/yarn/"><h3>Spun Yarn</h3><p>Spun in-house to any spec, from 200 bags. Twira 40/1 poly-acrylic fancy yarn in stock.</p><span class="more">View specification &rarr;</span></a>
-      <a class="b2-card" href="quote/?type=Sample%20%2F%20spec%20sheet" data-track="rfq_cta_clicked" data-track-label="home_sample_card"><h3>Samples &amp; Spec Sheets</h3><p>Check the cloth before you book. Ask for a swatch, sample or full spec sheet on any quality.</p><span class="more">Request a sample &rarr;</span></a>
+    <div class="hs-head">
+      <h2 id="p-h" class="hs-h2">What you can order today</h2>
+      <a class="hs-link" href="products/">All fabric specifications <span aria-hidden="true">&rarr;</span></a>
+    </div>
+    <ul class="hp-grid">
+      <li><a class="hp-card" href="products/custom-greige-dyed-woven/"><span class="hp-pic hp-type"><b>Rs 250/m</b><small>Cotton greige, from</small></span><span class="hp-body"><h3>Greige cotton fabric</h3><p>In stock: 102 &times; 84 at Rs 290/m and 90 &times; 76 at Rs 250/m. Other constructions woven to spec.</p><span class="hp-more">View specification</span></span></a></li>
+      <li><a class="hp-card" href="products/mens-woven-suiting/"><span class="hp-pic"><img src="assets/products/eid-112x84/shade-03-teal-blue.webp" alt="Teal blue finished fabric, close view" width="480" height="480" loading="lazy" decoding="async"></span><span class="hp-body"><h3>Finished fabric lots</h3><p>PV 85:15 in stock: 112 &times; 84 at Rs 475/m and 100 &times; 80 at Rs 425/m, from 100 m.</p><span class="hp-more">View specification</span></span></a></li>
+      <li><a class="hp-card" href="products/pv-suiting-fabrics/"><span class="hp-pic"><img src="assets/products/pv-suiting/pv-royal-blue.webp" alt="Folded royal blue PV suiting fabric" width="800" height="600" loading="lazy" decoding="async"></span><span class="hp-body"><h3>PV suiting</h3><p>New PV 90:10 qualities from 25 December 2026. Book quantities now.</p><span class="hp-more">View specification</span></span></a></li>
+      <li><a class="hp-card" href="manufacturing/"><span class="hp-pic hp-type hp-ink"><b>Any</b><small>Woven construction</small></span><span class="hp-body"><h3>Custom constructions</h3><p>Any woven construction to your spec. Greige from 12,000 m, dyed through our dyeing partners.</p><span class="hp-more">How it works</span></span></a></li>
+      <li><a class="hp-card" href="products/yarn/"><span class="hp-pic"><img src="assets/products/yarn/twira-natural.webp" alt="Cone of natural Twira poly-acrylic fancy yarn" width="800" height="800" loading="lazy" decoding="async"></span><span class="hp-body"><h3>Spun yarn</h3><p>Spun in-house to any spec, from 200 bags. Twira 40/1 poly-acrylic fancy yarn in stock.</p><span class="hp-more">View specification</span></span></a></li>
+      <li><a class="hp-card" href="quote/?type=Sample%20%2F%20spec%20sheet" data-track="rfq_cta_clicked" data-track-label="home_sample_card"><span class="hp-pic hp-type"><b>Swatch</b><small>Before you book</small></span><span class="hp-body"><h3>Samples and spec sheets</h3><p>Check the cloth before you book. Ask for a swatch, sample or full spec sheet on any quality.</p><span class="hp-more">Request a sample</span></span></a></li>
+    </ul>
+  </div>
+</section>
+
+<!-- CUSTOM BULK ORDERS: pinned-chapters moment -->
+<section class="hs hs-orders" id="orders" data-moment="pinned-chapters" aria-labelledby="o-h">
+  <div class="container mo-pc__grid">
+    <div class="mo-pc__text">
+      <div class="ho-head">
+        <h2 id="o-h" class="hs-h2">Need a construction we don&rsquo;t stock?</h2>
+        <p class="hs-lead">Send the composition, construction, width, shade and quantity. Greige minimum: 12,000 m. Finished stock from 100 m.</p>
+      </div>
+      <ol class="mo-pc__steps">
+        <li class="mo-pc__step">
+          <h3>Share your spec, get a quotation</h3>
+          <p>Composition, construction (ends &times; picks), width, shade and quantity; a reference swatch helps. ENZO quotes per metre for your quantity, with the timeline.</p>
+          <figure class="mo-pc__visual"><img src="assets/products/pv-suiting/pv-teal.webp" alt="Folded teal PV fabric with its selvedge showing" width="800" height="600" loading="lazy" decoding="async"></figure>
+        </li>
+        <li class="mo-pc__step">
+          <h3>We weave it</h3>
+          <p>Made to the specification you approved, from yarn spun at our own facility, and dyed through our dyeing partners where needed.</p>
+          <figure class="mo-pc__visual"><img src="assets/about.webp" alt="Rows of looms on a weaving-hall floor under high windows" width="1920" height="1080" loading="lazy" decoding="async"></figure>
+        </li>
+        <li class="mo-pc__step">
+          <h3>Inspected and dispatched</h3>
+          <p>Independent final inspection before the fabric leaves, then dispatch to buyers in Pakistan and abroad. FOB Karachi or EXW.</p>
+          <figure class="mo-pc__visual"><img src="assets/products/pv-suiting/pv-navy.webp" alt="Folded navy PV fabric piece with its selvedge mark" width="800" height="600" loading="lazy" decoding="async"></figure>
+        </li>
+      </ol>
+      <div class="ho-cta"><a href="quote/" class="btn btn-primary" data-track="rfq_cta_clicked" data-track-label="home_custom">Start an RFQ</a></div>
+    </div>
+    <div class="mo-pc__visuals"></div>
+  </div>
+</section>
+
+<!-- STOCK FILM -->
+<section class="hs hs-ink" id="stock" aria-labelledby="s-h">
+  <div class="container hv-grid">
+    <div class="hv-text">
+      <h2 id="s-h" class="hs-h2">Finished fabric, in stock in Lahore</h2>
+      <p class="hs-lead">The stock room: finished fabric folded and packed for dispatch. Ask for the lot list with quantities and specs.</p>
+      <div class="hx-actions"><a href="quote/?type=Ready%20Stock" class="btn btn-invert" data-track="rfq_cta_clicked" data-track-label="home_stock">Enquire on a lot</a></div>
+    </div>
+    <div class="vid hv-vid" data-video>
+      <video muted loop playsinline preload="none" poster="assets/video/enzo-stock-walkthrough-poster.webp" width="848" height="478" aria-label="Walk-through of finished fabric pieces in the ENZO stock room, folded and packed for dispatch">
+        <source src="assets/video/enzo-stock-walkthrough.mp4" type="video/mp4">
+      </video>
+      <button type="button" class="vid-toggle">Play</button>
     </div>
   </div>
 </section>
 
-
-
-<!-- CUSTOM BULK ORDERS -->
-<section class="hm-section on-dark" id="orders">
-  <div class="container">
-    <div class="hm-orders">
-      <div>
-        <p class="hm-eyebrow mb-2">Custom Bulk Orders</p>
-        <h2 class="hm-h2 reveal">Need a construction we don&rsquo;t stock?</h2>
-        <p class="hm-lead reveal" style="margin-top:var(--s3)">Need something that is not on the list? Send the composition, construction, width, shade and quantity. ENZO reviews the specification, quotes per metre, weaves, and inspects before dispatch.</p>
-        <div class="hm-actions" style="margin-top:var(--s4)"><a href="quote/" class="hm-btn hm-btn-white" data-track="rfq_cta_clicked" data-track-label="home_custom">Start an RFQ</a></div>
-      </div>
-      <div class="hm-steps">
-        <div class="hm-step reveal"><div><h3>Share your spec</h3><p>Composition, construction (ends &times; picks), width, shade and quantity. A reference swatch helps.</p></div></div>
-        <div class="hm-step reveal"><div><h3>Get a quotation</h3><p>Per-metre pricing for your quantity, with the timeline for your specification.</p></div></div>
-        <div class="hm-step reveal"><div><h3>We weave it</h3><p>Made to the specification you approved, dyed where needed.</p></div></div>
-        <div class="hm-step reveal"><div><h3>Inspected and dispatched</h3><p>Independent final inspection before the fabric leaves, then dispatch to buyers in Pakistan and abroad.</p></div></div>
-      </div>
+<!-- BUYERS -->
+<section class="hs" id="model" aria-labelledby="m-h">
+  <div class="container hb-grid">
+    <div>
+      <h2 id="m-h" class="hs-h2">Any woven fabric, made to your spec</h2>
+      <p class="hs-lead">Any woven fabric can be easily produced. Send your specification and ENZO quotes, makes the fabric and inspects it before dispatch.</p>
+      <div class="hx-actions"><a class="btn btn-secondary" href="manufacturing/">How manufacturing works</a></div>
     </div>
-    <div class="hm-paths">
-      <div class="hm-path p1 reveal"><p class="hm-eyebrow" style="color:var(--b-300)">Custom &amp; bulk</p><div class="big">To spec</div><h3>Any woven construction</h3><p>Greige minimum: 12,000 m. Finished stock from 100 m. <a href="quote/" style="text-decoration:underline">Request a quote</a>.</p></div>
-      <div class="hm-path p2 reveal"><p class="hm-eyebrow">Ready stock</p><div class="big" style="color:var(--b-700)">Rs 250/m</div><h3>Ready lots, priced per metre</h3><p>Cotton greige from Rs 250/m, finished lots from Rs 425/m. From 100 m finished. FOB Karachi or EXW.</p><a href="https://wa.me/923126418414?text=Hi%20ENZO%2C%20please%20send%20the%20current%20ready-stock%20list." class="hm-btn hm-btn-blue" style="margin-top:var(--s2)" target="_blank" rel="noopener noreferrer" data-track="whatsapp_cta_clicked" data-track-label="home_stock_list">Get the stock list</a></div>
-    </div>
-  </div>
-</section>
-
-<!-- STOCK VIDEO -->
-<section class="hm-section on-tint" id="stock">
-  <div class="container">
-    <div class="hm-video">
-      <div class="vid" data-video>
-          <video muted loop playsinline preload="none" poster="assets/video/enzo-stock-walkthrough-poster.webp" width="848" height="478" aria-label="Walk-through of finished fabric pieces in the ENZO stock room, folded and packed in plastic">
-            <source src="assets/video/enzo-stock-walkthrough.mp4" type="video/mp4">
-          </video>
-          <button type="button" class="vid-toggle">Play</button>
-        </div>
-      <div>
-        <p class="hm-eyebrow mb-2">Ready stock</p>
-        <h2 class="hm-h2 reveal">Finished fabric, in stock in Lahore.</h2>
-        <p class="hm-lead reveal" style="margin-top:var(--s3)">The stock room: finished fabric folded and packed for dispatch. Ask for the lot list with quantities and specs.</p>
-        <div class="hm-actions" style="margin-top:var(--s4)"><a href="quote/?type=Ready%20Stock" class="hm-btn hm-btn-blue" data-track="rfq_cta_clicked" data-track-label="home_stock">Enquire on a lot</a></div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="b2-sec" id="model">
-  <div class="container">
-    <div class="b2-split">
-      <div>
-        <p class="hm-eyebrow mb-2">How ENZO works</p>
-        <h2>Any woven fabric, made to your spec.</h2>
-        <div class="b2-prose">
-          <p>Any woven fabric can be easily produced. Send your specification and ENZO quotes, makes the fabric and inspects it before dispatch.</p>
-        </div>
-        <div class="b2-actions" style="margin-top:var(--s3)"><a class="btn btn-secondary" href="manufacturing/">How it works</a></div>
-      </div>
-      <div>
-        <p class="hm-eyebrow mb-2">International buyers</p>
-        <h2>Sourcing from Pakistan?</h2>
-        <div class="b2-prose"><p>ENZO works with wholesalers, garment manufacturers, brands and sourcing agents in Pakistan and abroad, including the UK, the Gulf, the US, the EU, Bangladesh and China. Incoterms: FOB Karachi or EXW. Documents and timelines are set per order.</p></div>
-        <div class="b2-actions" style="margin-top:var(--s3)"><a class="btn btn-secondary" href="international-buyers/">Information for international buyers</a><a class="btn btn-secondary" href="knowledge-centre/">Knowledge Centre</a></div>
-      </div>
+    <div class="hb-card">
+      <h3>Sourcing from Pakistan?</h3>
+      <p>ENZO works with wholesalers, garment manufacturers, brands and sourcing agents in Pakistan and abroad, including the UK, the Gulf, the US, the EU, Bangladesh and China. Incoterms: FOB Karachi or EXW. Documents and timelines are set per order.</p>
+      <ul class="hb-links">
+        <li><a class="hs-link" href="international-buyers/">Information for international buyers <span aria-hidden="true">&rarr;</span></a></li>
+        <li><a class="hs-link" href="knowledge-centre/">Knowledge Centre <span aria-hidden="true">&rarr;</span></a></li>
+        <li><a class="hs-link" href="journal.html">Journal <span aria-hidden="true">&rarr;</span></a></li>
+      </ul>
     </div>
   </div>
 </section>
 
 <!-- STORY -->
-<section class="hm-section" id="story">
-  <div class="container">
-    <div class="hm-story">
-      <div>
-        <p class="hm-eyebrow mb-2">Who We Are</p>
-        <h2 class="hm-h2 reveal">In textiles since 1996. ENZO since 2014.</h2>
-        <p class="hm-lead reveal" style="margin-top:var(--s3)">ENZO Textiles is the fabric brand of Humayun Ibrahim Textile, a Lahore family business. Production is in Faisalabad and Lahore; the office is in Lahore.</p>
-        <a href="about.html" class="hm-link">About ENZO <span aria-hidden="true">&rarr;</span></a>
-      </div>
-      <div class="hm-time reveal">
-        <div><b>1996</b><span>Humayun Ibrahim Textile is founded.</span></div>
-        <div><b>2014</b><span>The ENZO brand is launched.</span></div>
-        <div style="border-bottom:2px solid var(--ink)"><b>Today</b><span>Greige and finished woven fabric for B2B buyers, produced in Faisalabad and Lahore.</span></div>
-      </div>
+<section class="hs hs-stone" id="story" aria-labelledby="st-h">
+  <div class="container hst-grid">
+    <div>
+      <h2 id="st-h" class="hs-h2 hst-h">In textiles since 1996. ENZO since 2014.</h2>
+      <p class="hs-lead">ENZO Textiles is the fabric brand of Humayun Ibrahim Textile, a Lahore family business. Production is in Faisalabad and Lahore; the office is in Lahore.</p>
+      <a href="about.html" class="hs-link hst-more">About ENZO <span aria-hidden="true">&rarr;</span></a>
     </div>
+    <ol class="hst-time">
+      <li><b>1996</b><span>Humayun Ibrahim Textile is founded.</span></li>
+      <li><b>2014</b><span>The ENZO brand is launched.</span></li>
+      <li><b>Today</b><span>Greige and finished woven fabric for B2B buyers, produced in Faisalabad and Lahore.</span></li>
+    </ol>
   </div>
 </section>
 
-
 <!-- CONTACT -->
-<section class="hm-section on-ink" id="contact">
-  <div class="container">
-    <div class="hm-contact">
-      <div>
-        <p class="hm-eyebrow mb-2" style="color:var(--b-300)">Quick enquiry</p>
-        <h2 class="hm-h2 reveal" style="color:#fff">Tell us the item and quantity. We reply with a price.</h2>
-        <p class="hm-lead" style="color:#C9D3F2;margin-top:var(--s2)">Name, WhatsApp or email, item and quantity are enough. For a full specification use the <a href="quote/" style="text-decoration:underline;color:#fff">RFQ form</a>.</p>
-        <div class="hm-ways">
-          <div class="hm-way"><svg viewBox="0 0 24 24"><path d="M4 6h16v12H4z"/><path d="m4 7 8 6 8-6"/></svg><div><small>Email</small><a href="mailto:info@enzolhr.com">info@enzolhr.com</a></div></div>
-          <div class="hm-way"><svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a1 1 0 0 1-1 1A15 15 0 0 1 4 5a1 1 0 0 1 1-1z"/></svg><div><small>WhatsApp / Phone</small><a href="https://wa.me/923126418414" target="_blank" rel="noopener noreferrer">+92&nbsp;312&nbsp;6418414</a></div></div>
-          <div class="hm-way"><svg viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg><div><small>Office</small><span>4th Floor, ENZO Tower, Thokar Niaz Baig, Multan Road, Lahore</span></div></div>
-        </div>
-      </div>
-      <form class="hm-form reveal" id="quote-form" action="https://formspree.io/f/mljjawgw" method="POST" novalidate>
-        <h3>Quick enquiry</h3>
-        <input type="hidden" name="_subject" value="New ENZO quote request">
-        <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;opacity:0;height:0;width:0">
-        <div class="hm-row">
-          <label>Your name<input type="text" id="f-name" name="name" autocomplete="name" required></label>
-          <label>Company (optional)<input type="text" id="f-company" name="company" autocomplete="organization"></label>
-        </div>
-        <div class="hm-row">
-          <label>WhatsApp / Phone<input type="tel" id="f-phone" name="phone" autocomplete="tel" inputmode="tel" placeholder="03xx xxxxxxx"></label>
-          <label>Email<input type="email" id="f-email" name="email" autocomplete="email"></label>
-        </div>
-        <div class="hm-row">
-          <label>Item / lot<select id="f-quality" name="quality"><option>Cotton greige 102×84 64in</option><option>Cotton greige 90×76 61in</option><option>Finished lot 112×84 / 100×80</option><option>PV (from 25 Dec 2026)</option><option>Custom spec</option><option>Sample / spec sheet</option><option>Spun yarn / Twira</option><option>Flax fibre</option></select></label>
-          <label>Quantity<input type="text" id="f-qty" name="quantity" placeholder="e.g. 5,000 m"><span class="hint">WhatsApp or email: one is enough.</span></label>
-        </div>
-        <label>Details<textarea id="f-msg" name="message" placeholder="Target spec: composition, construction, width, shade, delivery city&hellip;"></textarea></label>
-        <p class="fs-status" id="fs-status" role="status" aria-live="polite" style="min-height:1.4em;font-size:.95rem;margin:0"></p>
-        <div class="hm-form-actions">
-          <button type="submit" class="hm-btn hm-btn-blue" id="fs-send">Get my price</button>
-          <button type="button" class="hm-btn hm-btn-ink" id="send-wa"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg> WhatsApp instead</button>
-        </div>
-      </form>
+<section class="hs hs-ink" id="contact" aria-labelledby="c-h">
+  <div class="container hc-grid">
+    <div>
+      <h2 id="c-h" class="hs-h2">Tell us the item and quantity. We reply with a price.</h2>
+      <p class="hs-lead">Name, WhatsApp or email, item and quantity are enough. For a full specification use the <a class="hs-link" href="quote/">RFQ form</a>.</p>
+      <ul class="hc-ways">
+        <li><small>Email</small><a href="mailto:info@enzolhr.com">info@enzolhr.com</a></li>
+        <li><small>WhatsApp / phone</small><a href="https://wa.me/923126418414" target="_blank" rel="noopener noreferrer">+92&nbsp;312&nbsp;6418414</a></li>
+        <li><small>Office</small><span>ENZO Tower, Thokar Niaz Baig, Multan Road, Lahore</span></li>
+      </ul>
     </div>
+    <form class="hm-form" id="quote-form" action="https://formspree.io/f/mljjawgw" method="POST" novalidate>
+      <h3>Quick enquiry</h3>
+      <input type="hidden" name="_subject" value="New ENZO quote request">
+      <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;opacity:0;height:0;width:0">
+      <div class="hm-row">
+        <label>Your name<input type="text" id="f-name" name="name" autocomplete="name" required></label>
+        <label>Company (optional)<input type="text" id="f-company" name="company" autocomplete="organization"></label>
+      </div>
+      <div class="hm-row">
+        <label>WhatsApp / phone<input type="tel" id="f-phone" name="phone" autocomplete="tel" inputmode="tel" placeholder="03xx xxxxxxx"></label>
+        <label>Email<input type="email" id="f-email" name="email" autocomplete="email"></label>
+      </div>
+      <div class="hm-row">
+        <label>Item / lot<select id="f-quality" name="quality"><option>Cotton greige 102×84 64in</option><option>Cotton greige 90×76 61in</option><option>Finished lot 112×84 / 100×80</option><option>PV (from 25 Dec 2026)</option><option>Custom spec</option><option>Sample / spec sheet</option><option>Spun yarn / Twira</option><option>Flax fibre</option></select></label>
+        <label>Quantity<input type="text" id="f-qty" name="quantity" placeholder="e.g. 5,000 m"><span class="hint">WhatsApp or email: one is enough.</span></label>
+      </div>
+      <label>Details<textarea id="f-msg" name="message" placeholder="Target spec: composition, construction, width, shade, delivery city&hellip;"></textarea></label>
+      <p class="fs-status" id="fs-status" role="status" aria-live="polite"></p>
+      <div class="hm-form-actions">
+        <button type="submit" class="btn btn-primary" id="fs-send">Get my price</button>
+        <button type="button" class="btn btn-secondary" id="send-wa">WhatsApp instead</button>
+      </div>
+    </form>
   </div>
 </section>
 </main>
@@ -352,7 +345,6 @@
           <li><a href="resources/">Resources</a></li>
           <li><a href="journal.html">Journal</a></li>
           <li><a href="about.html">About</a></li>
-          <li><a href="https://shop.enzolhr.com">Shop</a></li>
         </ul>
       </div>
       <div class="footer-col">
@@ -366,7 +358,7 @@
     </div>
     <div class="footer-bottom">
       <p>&copy; 2026 ENZO Textiles &mdash; <span class="parent-name">Humayun Ibrahim Textile</span>. All rights reserved.</p>
-      <p>Production in Faisalabad &amp; Lahore &middot; B2B only &middot; Retail: shop.enzolhr.com</p>
+      <p>Production in Faisalabad &amp; Lahore &middot; B2B only &middot; Retail pieces: <a href="https://shop.enzolhr.com">shop.enzolhr.com</a></p>
     </div>
   </div>
 </footer>
@@ -378,11 +370,12 @@
 <script src="js/nav.js"></script>
 <script src="js/motion.js"></script>
 <script src="js/video.js"></script>
+<script type="module" src="assets/kit/moments/moments.js"></script>
 <script>
 (function(){
   var t0=Date.now(),form=document.getElementById('quote-form'),q=document.getElementById('f-quality'),st=document.getElementById('fs-status'),btn=document.getElementById('fs-send');
   document.querySelectorAll('[data-quality]').forEach(function(a){a.addEventListener('click',function(){q.value=a.getAttribute('data-quality');});});
-  function say(msg,ok){st.textContent=msg;st.style.color=ok?'#1E3585':'#B00020';}
+  function say(msg,ok){st.textContent=msg;st.style.color=ok?'#9FB0EE':'#FF9AA8';}
   function waText(){
     var v=function(id){return (document.getElementById(id).value||'').trim();};
     var l=['Hi ENZO, I would like a quote.'];

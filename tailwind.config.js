@@ -15,8 +15,8 @@ module.exports = {
         'copper':     '#4F6BD8',
       },
       fontFamily: {
-        sans:  ['Inter', '-apple-system', 'BlinkMacSystemFont', 'Segoe UI', 'Roboto', 'sans-serif'],
-        serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+        sans:  ['Hanken Grotesk', '-apple-system', 'BlinkMacSystemFont', 'Segoe UI', 'Roboto', 'sans-serif'],
+        serif: ['Hanken Grotesk', 'sans-serif'],
         mono:  ['ui-monospace', '"SF Mono"', '"JetBrains Mono"', 'Consolas', 'monospace'],
       },
       spacing: {
