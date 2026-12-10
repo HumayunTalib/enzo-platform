@@ -193,3 +193,5 @@
 @media(max-width:560px){.hm-wa span{display:none}.hm-wa{padding:14px}}
 .hm-form .btn-secondary{color:var(--navy);border-color:var(--navy)}
 .hm-form .btn-secondary:hover{background:var(--navy);color:#fff}
+.hq-more{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px 20px;margin:4px 0 0;padding:18px 28px;border:1px dashed var(--line-strong);border-radius:var(--r3);color:var(--slate);font-size:.9375rem}
+.hq-more .hs-link{display:inline-flex;min-height:44px;align-items:center}
