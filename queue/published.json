@@ -83,5 +83,10 @@
     "slug": "incoterms-for-fabric-shipments-fob-cif-fca",
     "scheduled": "2026-12-08",
     "live": "2026-12-08"
+  },
+  {
+    "slug": "payment-terms-fabric-export-tt-lc",
+    "scheduled": "2026-12-11",
+    "live": "2026-12-11"
   }
 ]
