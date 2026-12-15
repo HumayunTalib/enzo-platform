@@ -5,6 +5,7 @@ Disallow: /queue/
 Disallow: /tools/b2b/
 Disallow: /docs/
 Disallow: /content/
+Disallow: /cdn-cgi/
 
 # SEO-tool crawlers and bulk scrapers: no buyers come from these, they only add load and junk traffic.
 User-agent: AhrefsBot
