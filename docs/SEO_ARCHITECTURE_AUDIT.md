@@ -78,7 +78,7 @@ Intent map (qualitative, no volumes):
 | Conflict | Decision |
 |---|---|
 | Home claimed "own mill in Faisalabad", "own spinning unit 2003", "10,000 m minimum", "quote in one business day". | Replaced with the confirmed operating model. Minimum order and response time now say "confirmed in the quotation". The 2003 spinning milestone was removed from Home and About. |
-| Address: site said Main Westwood Road; brief said Multan Road. | New content and the footer use "4th Floor, ENZO Tower, Thokar Niaz Baig, Multan Road, Lahore". Please confirm. |
+| Address: site said Main Westwood Road; brief said Multan Road. | New content and the footer use "4th Floor, ENZO Tower, Plot 17, Main Westwood Road, Westwood Colony, Lahore". Please confirm. |
 | WhatsApp: site number +92 312 6418414 vs a different number in the brief. | Site number is used everywhere; `js/b2b-config.js` has an optional `WHATSAPP_SECONDARY` that adds a second button when filled. |
 | Ready Stock (prices, checkout) looks retail; the brief says never retail. | Kept, because it works and was requested earlier; labelled as a small ready-stock lot on B2B pages. Owner decision pending. |
 | Legacy Journal and About copy about Bluebird/LoomAura/VP Gold/Stan, "our own looms", "no intermediary margin", "one business day". | Not edited (owner knowledge needed). Locations are listed in `TODO_VERIFICATION.md`. |

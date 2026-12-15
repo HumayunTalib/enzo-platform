@@ -21,7 +21,7 @@ For each of PV Suiting Fabrics, Men's Woven Suiting and Custom Greige & Dyed Wov
 - [ ] PV category uses the real MOSES photos; confirm composition and GSM before claiming specs for MOSES
 
 ## 3. Contact and identity
-- [ ] Address: new content uses "4th Floor, ENZO Tower, Thokar Niaz Baig, Multan Road, Lahore"; the old site said Main Westwood Road
+- [ ] Address: new content uses "4th Floor, ENZO Tower, Plot 17, Main Westwood Road, Westwood Colony, Lahore"; the old site said Main Westwood Road
 - [ ] WhatsApp: site number is +92 312 6418414. If the second number is wanted, put it in `WHATSAPP_SECONDARY` in `js/b2b-config.js` and add `data-wa-secondary-ok` to the buttons
 - [ ] Confirm "Humayun Ibrahim Textile" should stay as the parent name in the footer and About
 
