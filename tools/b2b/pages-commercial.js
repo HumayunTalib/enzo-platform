@@ -27,7 +27,7 @@ const out = [];
       '<a class="b2-card flat" href="' + base + 'tools/fabric-construction/"><h3>Construction calculator</h3><p>Cover factor, balance and weave float.</p></a>' +
       '<a class="b2-card flat" href="' + base + 'resources/"><h3>Specification sheet template</h3><p>A print-ready sheet to complete and send.</p></a></div>', 'alt') +
     ctaBand(base, 'Send the specification you have', 'Partial specifications are fine. ENZO reviews what you send and replies with questions or a quotation.', '', 'Products overview');
-  out.push({ path: p, html: page({ path: p, title: 'Woven Fabric Manufacturer — Greige & Finished | ENZO Textiles', desc: 'Greige and finished woven fabric made to spec by ENZO Textiles, Lahore, with ready stock. Yarn and staple fibre also supplied. Spec blocks and RFQ for B2B buyers.', crumbs, pageType: 'CollectionPage', ld: [{ '@type': 'ItemList', itemListElement: DATA.categories.map((c, i) => ({ '@type': 'ListItem', position: i + 1, name: c.name, url: url(p + c.slug + '/') })) }, faqLD(faq)], body, scripts: ['js/motion.js'].slice(0, 0) }) });
+  out.push({ path: p, html: page({ path: p, title: 'Woven Fabric Manufacturer: Greige & Finished | ENZO Textiles', desc: 'Greige and finished woven fabric made to spec by ENZO Textiles, Lahore, with ready stock. Yarn and staple fibre too. Spec blocks and RFQ for B2B buyers.', crumbs, pageType: 'CollectionPage', ld: [{ '@type': 'ItemList', itemListElement: DATA.categories.map((c, i) => ({ '@type': 'ListItem', position: i + 1, name: c.name, url: url(p + c.slug + '/') })) }, faqLD(faq)], body, scripts: ['js/motion.js'].slice(0, 0) }) });
 })();
 
 /* ---------------- category pages ---------------- */

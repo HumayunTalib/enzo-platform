@@ -306,7 +306,7 @@
     cmpFields.push({ id: p + 'epi', label: 'EPI', unit: 'ends/in', def: d.epi, min: 1, step: 1, grp: G }, { id: p + 'ppi', label: 'PPI', unit: 'picks/in', def: d.ppi, min: 1, step: 1, grp: G }, { id: p + 'neW', label: 'Warp count', unit: 'Ne', def: d.neW, min: 0.5, step: 0.5, grp: G }, { id: p + 'neF', label: 'Weft count', unit: 'Ne', def: d.neF, min: 0.5, step: 0.5, grp: G }, { id: p + 'wv', label: 'Weave', type: 'select', def: d.wv, options: WEAVE_OPTS, grp: G }, { id: p + 'wd', label: 'Width', unit: 'in', def: d.w, min: 1, step: 0.5, grp: G });
   });
   T.compare = {
-    slug: 'spec-comparison', name: 'Fabric Specification Comparison Tool', short: 'Compare two constructions side by side',
+    slug: 'spec-comparison', seoTitle: 'Fabric Specification Comparison Tool, Free Online', name: 'Fabric Specification Comparison Tool', short: 'Compare two constructions side by side',
     h1: 'Fabric Specification Comparison Tool: Compare Two Woven Constructions',
     desc: 'Compare two woven fabric constructions side by side: GSM, cover factor, balance and yarn weight per metre. Sample values are placeholders, not specs.',
     kw: 'fabric comparison tool, compare fabric constructions, 36/1 vs 26/1 fabric, EPI PPI comparison',

@@ -12,7 +12,7 @@ const SEO = {
   'cover-factor-and-fabric-balance': 'Cover Factor and Fabric Balance in Woven Fabric | ENZO',
   'how-to-write-a-woven-fabric-specification-for-an-rfq': 'How to Write a Woven Fabric Specification for an RFQ | ENZO',
   'ready-stock-vs-custom-weave': 'Ready Stock vs Custom Weave for Bulk Fabric | ENZO',
-  'shuttleless-looms-for-suiting-fabric': 'Shuttleless Looms: Air-Jet, Rapier, Projectile, Water-Jet | ENZO',
+  'shuttleless-looms-for-suiting-fabric': 'Shuttleless Looms: Air-Jet, Rapier, Projectile, Water-Jet',
   'bulk-fabric-pre-shipment-inspection': 'Pre-Shipment Fabric Inspection and the 4-Point System | ENZO'
 };
 const DATE = '2026-11-19', DATE_H = '19 November 2026';
