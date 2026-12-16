@@ -84,6 +84,7 @@ DATA.categories.forEach(c => {
   const faq = [
     ['Does ENZO export fabric?', 'Yes. ENZO quotes FOB Karachi or EXW. Documentation and payment terms are agreed per order and set out in the quotation.'],
     ['Which Incoterms does ENZO offer?', 'FOB Karachi and EXW.'],
+    ['Can I get prices in US dollars?', 'Yes. Prices on this site are in Pakistani rupees. Export quotations are given in USD on request, FOB Karachi or EXW.'],
     ['What is the minimum order for export?', 'Greige: 12,000 m. Finished stock: from 100 m.'],
     ['Can I get a reference sample before ordering?', 'Sampling is arranged per order. Ask for sample terms in your RFQ.'],
     ['How do I know the quality before shipment?', 'ENZO carries out an independent final quality inspection before dispatch. If you need your own inspector or an inspection method such as the four-point system, say so in the RFQ.']
