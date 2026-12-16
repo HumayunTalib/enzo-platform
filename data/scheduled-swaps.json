@@ -1,0 +1,25 @@
+{
+  "_note": "Wording changes that build.js applies on or after their date (UTC). The daily publish workflow runs build.js at 03:30 UTC, so a change dated 2026-12-25 goes live that morning at 08:30 Pakistan time. Each pair replaces 'from' with 'to' in every page and source file; once applied, the 'from' text no longer exists, so running again changes nothing.",
+  "swaps": [
+    {
+      "date": "2026-12-25",
+      "label": "PV 90:10 lots arrive: change 'from 25 December' wording to 'in stock'",
+      "pairs": [
+        ["New PV 90:10 qualities from 25 December 2026. PV qualities are available from 25 December 2026.", "New PV 90:10 qualities in stock now."],
+        ["New PV 90:10 qualities from 25 December 2026. PV 85:15 finished lots in stock now.", "PV 90:10 and PV 85:15 finished lots in stock now."],
+        ["New PV 90:10 qualities from 25 December 2026. Book quantities now.", "New PV 90:10 qualities in stock now. Ask for the lot list."],
+        ["New PV 90:10 from 25 December 2026.", "New PV 90:10 in stock now."],
+        ["PV qualities are available from 25 December 2026.", "PV 90:10 qualities are in stock now."],
+        ["PV Suiting Fabric: Polyester-Viscose, Available from 25 December 2026", "PV Suiting Fabric: Polyester-Viscose, in Stock in Lahore"],
+        ["PV Suiting Fabric Manufacturer, Pakistan — 90:10 from 25 Dec", "PV Suiting Fabric Manufacturer, Pakistan — 90:10 in Stock"],
+        ["Lahore, available from 25 December 2026. Send your quantity now to book against the first lots.", "Lahore, in stock now. Send your quantity for a price and the lot list."],
+        ["New PV 90:10 qualities are available from 25 December 2026: send quantities now to book against the first lots, or order", "New PV 90:10 qualities are in stock now: ask for the lot list, or order"],
+        ["\"From 25 December 2026\"", "\"In stock now\""],
+        ["To be announced with the 25 December lots.", "On request, per lot and quantity."],
+        ["PV suiting (from 25 Dec 2026)", "PV suiting (in stock)"],
+        ["PV (from 25 Dec 2026)", "PV (in stock)"],
+        ["PV Suiting (from 25 Dec)", "PV Suiting (in stock)"]
+      ]
+    }
+  ]
+}

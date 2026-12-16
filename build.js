@@ -1,5 +1,6 @@
 const fs   = require('fs');
 const path = require('path');
+try { require('./tools/scheduled-swaps.js'); } catch (e) { console.error('scheduled swaps failed:', e.message); }
 
 function copyDir(src, dest) {
   if (!fs.existsSync(src)) return;
