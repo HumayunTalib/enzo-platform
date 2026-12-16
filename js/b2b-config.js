@@ -4,6 +4,6 @@ window.ENZO_B2B = {
   WHATSAPP_SECONDARY: '',            // optional second WhatsApp number, digits only; shows a second button when set
   EMAIL: 'info@enzolhr.com',
   FORMSPREE: 'https://formspree.io/f/mljjawgw',
-  GA4_ID: '',                        // e.g. 'G-XXXXXXXXXX' — leave blank until you have one (also add Google domains to the CSP)
+  GA4_ID: 'G-BQ988MWHS6',             // Google Analytics 4 measurement ID (Google domains are allowed in each page's CSP)
   DEBUG: false
 };
