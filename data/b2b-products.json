@@ -56,7 +56,12 @@
       "formComposition": "Cotton",
       "photos": [],
       "photoAlt": [],
-      "photoNote": ""
+      "photoNote": "",
+      "offer": {
+        "low": 250,
+        "high": 290,
+        "count": 2
+      }
     },
     {
       "slug": "mens-woven-suiting",
@@ -112,7 +117,12 @@
         "Finished 112 × 84 fabric, navy blue shade, close view",
         "Finished 112 × 84 fabric, olive shade, close view"
       ],
-      "photoNote": "Finished 112 × 84 lot from ENZO stock. Shades vary by screen; ask for a swatch before you book."
+      "photoNote": "Finished 112 × 84 lot from ENZO stock. Shades vary by screen; ask for a swatch before you book.",
+      "offer": {
+        "low": 425,
+        "high": 475,
+        "count": 2
+      }
     },
     {
       "slug": "pv-suiting-fabrics",
