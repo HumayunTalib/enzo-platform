@@ -1,0 +1,22 @@
+name: Tell search engines about changed pages
+
+on:
+  push:
+    branches: [main]
+    paths: ['**.html', 'sitemap.xml', 'partials/**']
+
+jobs:
+  indexnow:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Wait for GitHub Pages to publish
+        run: sleep 120
+      - name: Ping IndexNow (Bing, Yandex and others)
+        continue-on-error: true
+        run: node tools/indexnow.js "${{ github.event.before }}" "${{ github.sha }}"
