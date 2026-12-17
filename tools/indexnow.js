@@ -10,7 +10,7 @@ try {
 } catch (e) { console.log('IndexNow: could not read changed files'); process.exit(0); }
 var inMap = {};
 [...fs.readFileSync('sitemap.xml', 'utf8').matchAll(/<loc>([^<]+)<\/loc>/g)].forEach(function (m) { inMap[m[1]] = 1; });
-var all = files.some(function (f) { return /^(partials\/|css\/|output\.css)/.test(f); });
+var all = process.env.ALL === '1' || files.some(function (f) { return /^(partials\/|css\/|output\.css)/.test(f); });
 var urls = all ? Object.keys(inMap) : files.map(function (f) {
   if (f === 'index.html') return BASE + '/';
   if (/\/index\.html$/.test(f)) return BASE + '/' + f.replace(/index\.html$/, '');

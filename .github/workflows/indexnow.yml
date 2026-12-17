@@ -4,6 +4,7 @@ on:
   push:
     branches: [main]
     paths: ['**.html', 'sitemap.xml', 'partials/**']
+  workflow_dispatch:           # run by hand to send every sitemap page
 
 jobs:
   indexnow:
@@ -19,4 +20,6 @@ jobs:
         run: sleep 120
       - name: Ping IndexNow (Bing, Yandex and others)
         continue-on-error: true
+        env:
+          ALL: ${{ github.event_name == 'workflow_dispatch' && '1' || '' }}
         run: node tools/indexnow.js "${{ github.event.before }}" "${{ github.sha }}"
