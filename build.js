@@ -108,6 +108,8 @@ function syncPartials() {
 // B2B pages are generated first so their chrome is synced in the same run.
 try { require('./tools/build-b2b.js'); } catch (e) { console.error('build-b2b failed:', e.message); process.exitCode = 1; }
 syncPartials();
+// content published in the ENZO admin (Website section): announcement bar, home banner, page titles and descriptions
+try { require('./tools/site-blocks.js').apply(); } catch (e) { console.error('site content failed:', e.message); process.exitCode = 1; }
 
 // ── Build dist/ (pages carry the synced partials; no further injection) ──
 var pages = ['index', 'about', 'journal', 'store'];

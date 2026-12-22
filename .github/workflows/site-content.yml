@@ -1,0 +1,38 @@
+name: Website content from the ENZO admin
+
+# What is published in the ENZO admin (Website section) reaches the pages here: the announcement bar,
+# the home page banner, and page titles and descriptions. Nothing is committed when nothing changed.
+on:
+  schedule:
+    - cron: '*/15 * * * *'    # every 15 minutes
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: site-content
+  cancel-in-progress: false
+
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Take published content from the admin
+        run: node tools/pull-site-content.js
+      - name: Rebuild pages if it changed
+        run: |
+          if [ -n "$(git status --porcelain content/site-blocks.json)" ]; then node build.js; else echo "No change."; fi
+      - name: Commit and push if anything changed
+        run: |
+          git config user.name  "enzo-website-content"
+          git config user.email "actions@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then echo "Nothing to commit."; exit 0; fi
+          git commit -m "Website content from the ENZO admin"
+          for i in 1 2 3; do git pull --rebase -q origin main && git push -q origin HEAD:main && exit 0; sleep 5; done
+          exit 1
