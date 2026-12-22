@@ -1,0 +1,23 @@
+name: Tests (website content)
+
+# Checks that content published in the ENZO admin is written into the pages correctly, and that turning it off puts
+# every page back exactly. Runs on a throw-away copy of the site; nothing is committed.
+on:
+  push:
+    branches: [main]
+    paths: ['tools/site-blocks.js', 'tools/test-site-blocks.js', 'build.js', 'partials/**', 'index.html', '.github/workflows/test.yml']
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: node tools/test-site-blocks.js
