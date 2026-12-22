@@ -26,6 +26,14 @@
     };
     window.addEventListener('load', function () { (window.requestIdleCallback || function (f) { setTimeout(f, 1500); })(boot); });
   }
+  // ENZO's own page-view count (Visitors in the ENZO admin; see privacy.html): one POST per page, no cookies,
+  // skipped for Do-Not-Track / Global Privacy Control, and only on the live site.
+  if (!optOut && /^(www\.)?enzolhr\.com$/.test(location.hostname) && window.fetch) {
+    try {
+      fetch('/api/hit', { method: 'POST', keepalive: true, headers: { 'content-type': 'application/json' },
+        body: JSON.stringify({ p: location.pathname, r: document.referrer, s: new URLSearchParams(location.search).get('utm_source') || '' }) }).catch(function () {});
+    } catch (e) { /* never break the page */ }
+  }
   // Delegated click tracking: any element with data-track="event_name" (+ optional data-track-label)
   document.addEventListener('click', function (e) {
     var el = e.target.closest ? e.target.closest('[data-track]') : null;
