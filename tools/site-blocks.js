@@ -9,6 +9,12 @@
      menu              { items: [{ label, link, hidden }], cta_text, cta_link, cta_off }
                                                       the top menu, the phone menu and the header button on every page
      switches          { hide: [home section ids] }   home page sections switched off (they stay in the page, hidden)
+     board             { items: [{ kind, name, spec, stock, price, banner, short }] }   the home price board, the rows
+                                                      beside the banner photo and the quick-enquiry items
+     facts             { items: [{ figure, label }] } the figures under the home banner
+     photos            { hero: { id, w, h, alt }, board: { … } }   home photos from the admin's photo library;
+                                                      the workflow downloads them to assets/cms/site-<id>.webp
+     headings          { <home section id>: text }    home section headings
 
    Turning a block off puts back what the page had before. content/site-originals.json keeps, for each page we changed,
    the page's own text and what we put in; if the page has since been edited or regenerated, its new text is kept. */
@@ -58,6 +64,46 @@ function switchesStyle(s) {
   const ids = HOME_SECTIONS.filter(x => s && Array.isArray(s.hide) && s.hide.includes(x));
   return ids.length ? '<style>' + ids.map(x => '#' + x).join(',') + '{display:none!important}</style>' : '';
 }
+/* Home page parts set in the ENZO admin: the price board (with the rows beside the banner photo and the quick-enquiry
+   items), the figures under the banner, the two home photos and the section headings. Returns, for each marker on the
+   home page, the markup to put in, or null to keep the page's own. photoSrc(id) gives a photo's address, or null when
+   it is not there (the page then keeps its own photo). */
+const WA_NUMBER = '923126418414';
+const waLink = t => 'https://wa.me/' + WA_NUMBER + '?text=' + encodeURIComponent(t);
+function homeParts(blocks, photoSrc) {
+  const out = {};
+  const board = (blocks.board && Array.isArray(blocks.board.items) ? blocks.board.items : []).filter(i => i && i.name && i.price);
+  out['home-board'] = board.length ? '\n' + board.map(i => {
+    const fin = i.kind === 'finished';
+    return '      <div class="hq-item" role="listitem">\n' +
+      '        <div class="hq-top"><span class="hq-tag' + (fin ? ' hq-tag-f' : '') + '">' + (fin ? 'Finished' : 'Greige') + '</span>' + (i.stock ? '<span class="hq-stock">' + esc(i.stock) + '</span>' : '') + '</div>\n' +
+      '        <h3>' + esc(i.name) + '</h3>\n' +
+      (i.spec ? '        <p class="hq-spec">' + esc(i.spec) + '</p>\n' : '') +
+      '        <p class="hq-price"><b>Rs ' + esc(i.price) + '</b><small>per metre</small></p>\n' +
+      '        <div class="hq-links">\n' +
+      '          <a href="#contact" class="btn btn-primary btn-sm" data-quality="' + esc(i.name) + '">Quote this quality</a>\n' +
+      '          <a href="' + esc(waLink('Hi ENZO, is ' + i.name + ' available in stock?')) + '" class="hs-link" target="_blank" rel="noopener noreferrer">Check stock on WhatsApp</a>\n' +
+      '        </div>\n      </div>\n';
+  }).join('') : null;
+  out['home-form-items'] = board.length ? board.map(i => '<option>' + esc(i.name) + '</option>').join('') : null;
+  const rows = board.filter(i => i.banner).slice(0, 4);
+  out['home-banner-rows'] = rows.length ? '\n' + rows.map(i => '        <a class="hx-row" href="' + esc(waLink('Hi ENZO, is ' + i.name + ' available? Please send the lot details.')) + '" target="_blank" rel="noopener noreferrer" data-track="whatsapp_cta_clicked" data-track-label="home_chip"><span><b>' + esc(i.name) + '</b>' + (i.short ? '<small>' + esc(i.short) + '</small>' : '') + '</span><em>' + esc(i.price) + '</em></a>\n').join('') : null;
+
+  const facts = (blocks.facts && Array.isArray(blocks.facts.items) ? blocks.facts.items : []).filter(f => f && f.figure && f.label);
+  out['home-facts'] = facts.length ? '\n' + facts.map(f => '    <div><b>' + esc(f.figure) + '</b><span>' + esc(f.label) + '</span></div>\n').join('') : null;
+
+  const ph = blocks.photos || {}, img = (p, extra) => {
+    const src = p && p.id ? photoSrc(p.id) : null;
+    return src ? '<img src="' + esc(src) + '" alt="' + esc(p.alt || '') + '" width="' + (Number(p.w) || 1600) + '" height="' + (Number(p.h) || 1200) + '"' + extra + '>' : null;
+  };
+  out['home-photo-hero'] = img(ph.hero, ' fetchpriority="high"');
+  out['home-photo-board'] = img(ph.board, ' loading="lazy" decoding="async"');
+
+  const hd = blocks.headings || {};
+  for (const id of HOME_SECTIONS) out['home-h-' + id] = hd[id] ? esc(hd[id]) : null;
+  return out;
+}
+
 function applyMenu(html, parts) {
   if (!parts) return html;
   for (const k of Object.keys(parts)) {
@@ -120,6 +166,16 @@ function apply() {
     }
   }
 
+  // home page parts: price board, figures, photos, headings (each restorable, like the banner)
+  if (fs.existsSync('index.html')) {
+    const parts = homeParts(blocks, id => { const f = 'assets/cms/site-' + Number(id) + '.webp'; return fs.existsSync(f) ? f : null; });
+    for (const k of Object.keys(parts)) {
+      const re = new RegExp('(<!--#' + k + '-->)([\\s\\S]*?)(<!--/#' + k + '-->)');
+      const m = get('index.html').match(re); if (!m) continue;
+      manage(orig, 'home:' + k, m[2], parts[k], v => { pending['index.html'] = get('index.html').replace(re, (a, x, y, z) => x + v + z); changed.add('index.html'); });
+    }
+  }
+
   // home page switches
   if (fs.existsSync('index.html')) {
     const re = /<!--#home-switches-->[\s\S]*?<!--\/#home-switches-->/, html = get('index.html');
@@ -153,5 +209,5 @@ function apply() {
   console.log('site content → ' + changed.size + ' page(s) changed' + (Object.keys(blocks).length ? '' : ' (nothing published)'));
 }
 
-module.exports = { apply, fileFor, esc, safeLink, menuParts, switchesStyle, applyMenu, HOME_SECTIONS };
+module.exports = { apply, fileFor, esc, safeLink, menuParts, switchesStyle, applyMenu, homeParts, HOME_SECTIONS };
 if (require.main === module) apply();

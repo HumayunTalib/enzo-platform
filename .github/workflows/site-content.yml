@@ -1,7 +1,7 @@
 name: Website content from the ENZO admin
 
 # What is published in the ENZO admin (Website section) reaches the pages here: the announcement bar,
-# the home page banner, page titles and descriptions, the menu and home page sections. Nothing is committed when nothing changed.
+# the home page banner, page titles and descriptions, the menu, home page sections, price board, figures, photos and headings. Nothing is committed when nothing changed.
 on:
   schedule:
     - cron: '*/15 * * * *'    # every 15 minutes
@@ -26,7 +26,7 @@ jobs:
         run: node tools/pull-site-content.js
       - name: Rebuild pages if it changed
         run: |
-          if [ -n "$(git status --porcelain content/site-blocks.json)" ]; then node build.js; else echo "No change."; fi
+          if [ -n "$(git status --porcelain content/site-blocks.json assets/cms)" ]; then node build.js; else echo "No change."; fi
       - name: Commit and push if anything changed
         run: |
           git config user.name  "enzo-website-content"

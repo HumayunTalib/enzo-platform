@@ -11,6 +11,7 @@ for (const f of execSync('git ls-files', { cwd: src }).toString().split('\n').fi
 }
 sh('git init -q && git add -A && git -c user.name=t -c user.email=t@t commit -qm base');
 const read = f => fs.readFileSync(path.join(tmp, f), 'utf8');
+fs.mkdirSync(path.join(tmp, 'assets/cms'), { recursive: true }); fs.writeFileSync(path.join(tmp, 'assets/cms/site-7.webp'), 'RIFF....WEBP');
 const publish = blocks => { fs.writeFileSync(path.join(tmp, 'content/site-blocks.json'), JSON.stringify({ version: 1, blocks })); sh('node build.js'); };
 
 console.log('\nPublishing');
@@ -21,7 +22,11 @@ publish({
   'meta:/products/yarn/': { title: 'Yarn title', description: '' },
   'meta:/../secret': { title: 'should be ignored' },
   menu: { items: [{ label: 'Fabrics & yarn', link: '/products/' }, { label: 'Hidden one', link: '/about.html', hidden: true }, { label: 'Bad', link: 'javascript:alert(1)' }, { label: 'Wholesale', link: '/international-buyers/' }], cta_text: 'Get prices', cta_link: '/quote/' },
-  switches: { hide: ['stock', 'model', 'not-a-section'] }
+  switches: { hide: ['stock', 'model', 'not-a-section'] },
+  board: { items: [{ kind: 'greige', name: 'Cotton greige 96×72 & <b>', spec: '96 × 72 over 40s', stock: '5,000 m in stock', price: '270', banner: true, short: '40s × 40s' }, { kind: 'finished', name: 'Finished PV 112×84', spec: '', stock: '', price: '480' }] },
+  facts: { items: [{ figure: '30,000 m', label: 'Greige in stock' }] },
+  photos: { hero: { id: 7, w: 1600, h: 900, alt: 'Navy "fabric"' }, board: { id: 8, w: 1200, h: 900, alt: 'Missing file' } },
+  headings: { qualities: 'Today’s prices & stock', bogus: 'ignored' }
 });
 ok(/<title>About &quot;ENZO&quot;<\/title>/.test(read('about.html')), 'page title changed and escaped');
 ok(/og:description" content="New description"/.test(read('about.html')), 'social description changed too');
@@ -35,13 +40,22 @@ ok(!read('about.html').includes('Hidden one') && !read('about.html').includes('j
 ok(read('journal/what-is-gsm.html').includes('<!--#menu-cta--><a href="/quote/" class="btn btn-primary header-cta">Get prices</a><!--/#menu-cta-->'), 'header button on a journal page');
 ok(read('products/yarn/index.html').includes('<a href="/quote/" class="btn btn-primary btn-block">Get prices</a>'), 'phone menu has the button');
 ok(read('index.html').includes('<!--#home-switches--><style>#stock,#model{display:none!important}</style><!--/#home-switches-->'), 'home sections switched off, unknown ones ignored');
+const home = read('index.html');
+ok(home.includes('<h3>Cotton greige 96×72 &amp; &lt;b&gt;</h3>') && home.includes('<b>Rs 480</b>') && !home.includes('Cotton greige 90&times;76</h3>'), 'price board replaced, escaped');
+ok(home.includes('<span class="hq-tag hq-tag-f">Finished</span></div>'), 'finished card with no stock line');
+ok(home.includes('<!--#home-form-items--><option>Cotton greige 96×72 &amp; &lt;b&gt;</option><option>Finished PV 112×84</option><!--/#home-form-items-->'), 'quick-enquiry items follow the board');
+ok((home.split('<!--#home-banner-rows-->')[1] || '').split('<!--/#home-banner-rows-->')[0].match(/class="hx-row"/g).length === 1 && home.includes('<small>40s × 40s</small></span><em>270</em>'), 'banner rows: only the ticked card');
+ok(home.includes('<div><b>30,000 m</b><span>Greige in stock</span></div>') && !home.includes('25,800 m'), 'figures replaced');
+ok(home.includes('<!--#home-photo-hero--><img src="assets/cms/site-7.webp" alt="Navy &quot;fabric&quot;" width="1600" height="900" fetchpriority="high"><!--/#home-photo-hero-->'), 'hero photo from the library');
+ok(home.includes('eid-112x84-photo.webp'), 'board photo kept when its file did not download');
+ok(home.includes('<!--#home-h-qualities-->Today’s prices &amp; stock<!--/#home-h-qualities-->') && home.includes('<!--#home-h-stock-->Finished fabric, in stock in Lahore<!--/#home-h-stock-->'), 'one heading changed, others kept');
 publish({ menu: { items: [{ label: 'Fabrics', link: '/products/' }], cta_off: true, cta_text: 'x', cta_link: '/quote/' } });
 ok(read('about.html').includes('<!--#menu-cta--><!--/#menu-cta-->') && !/btn-block/.test(read('about.html').split('<!--#menu-mobile-->')[1].split('<!--/#menu-mobile-->')[0]), 'header button switched off on both menus');
 ok(read('index.html').includes('<!--#home-switches--><!--/#home-switches-->'), 'switches cleared');
 
 console.log('\nTurning everything off');
 publish({});
-const status = sh('git status --porcelain -- . ":!content/site-blocks.json" ":!content/site-originals.json"').trim();
+const status = sh('git status --porcelain -- . ":!content/site-blocks.json" ":!content/site-originals.json" ":!assets/cms"').trim();
 ok(status === '', 'every page is exactly as it was', status);
 
 console.log('\nA page edited by hand while its title is changed keeps the hand edit when the title is turned off');
