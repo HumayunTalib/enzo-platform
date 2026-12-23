@@ -6,6 +6,9 @@
      announcement      { text, link, link_text }      a slim bar at the bottom of every page; empty text = no bar
      hero              { kicker, headline, lead }     the home page banner; headline lines split on new lines
      meta:<page path>  { title, description }         search title and description of one page
+     menu              { items: [{ label, link, hidden }], cta_text, cta_link, cta_off }
+                                                      the top menu, the phone menu and the header button on every page
+     switches          { hide: [home section ids] }   home page sections switched off (they stay in the page, hidden)
 
    Turning a block off puts back what the page had before. content/site-originals.json keeps, for each page we changed,
    the page's own text and what we put in; if the page has since been edited or regenerated, its new text is kept. */
@@ -36,6 +39,33 @@ function writeFields(html, vals) {
   return html;
 }
 const same = (a, b) => JSON.stringify(a) === JSON.stringify(b);
+
+/* The menu and the home switches. The ENZO admin (worker/src/site-render.js in enzo-shop) has the same two functions
+   for its preview: keep them the same. */
+const HOME_SECTIONS = ['qualities', 'products', 'orders', 'stock', 'model', 'story', 'contact'];
+function menuParts(m) {
+  const items = (m && m.items || []).filter(i => i && !i.hidden && i.label && safeLink(i.link));
+  if (!items.length) return null;   // no menu set: the page keeps the partial's own
+  const a = (i, cls) => '<a href="' + esc(safeLink(i.link)) + '"' + (cls ? ' class="' + cls + '"' : '') + '>' + esc(i.label) + '</a>';
+  const cta = !m.cta_off && m.cta_text && safeLink(m.cta_link) ? { label: m.cta_text, link: m.cta_link } : null;
+  return {
+    menu: '\n' + items.map(i => '      ' + a(i) + '\n').join('') + '    ',
+    'menu-mobile': '\n' + items.map(i => '  ' + a(i) + '\n').join('') + (cta ? '  ' + a(cta, 'btn btn-primary btn-block') + '\n' : ''),
+    'menu-cta': cta ? a(cta, 'btn btn-primary header-cta') : ''
+  };
+}
+function switchesStyle(s) {
+  const ids = HOME_SECTIONS.filter(x => s && Array.isArray(s.hide) && s.hide.includes(x));
+  return ids.length ? '<style>' + ids.map(x => '#' + x).join(',') + '{display:none!important}</style>' : '';
+}
+function applyMenu(html, parts) {
+  if (!parts) return html;
+  for (const k of Object.keys(parts)) {
+    const re = new RegExp('(<!--#' + k + '-->)[\\s\\S]*?(<!--/#' + k + '-->)');
+    if (re.test(html)) html = html.replace(re, (x, o, c) => o + parts[k] + c);
+  }
+  return html;
+}
 
 // one managed spot in one file: put `want` in (or the original back when want is null), remembering the original
 function manage(orig, id, current, want, write) {
@@ -90,6 +120,16 @@ function apply() {
     }
   }
 
+  // home page switches
+  if (fs.existsSync('index.html')) {
+    const re = /<!--#home-switches-->[\s\S]*?<!--\/#home-switches-->/, html = get('index.html');
+    if (re.test(html)) {
+      const next = html.replace(re, '<!--#home-switches-->' + switchesStyle(blocks.switches) + '<!--/#home-switches-->');
+      if (next !== html) { pending['index.html'] = next; changed.add('index.html'); }
+    }
+  }
+  const menu = menuParts(blocks.menu);
+
   // announcement bar, between <!--#announcement--> markers that the footer partial puts on every page
   const a = blocks.announcement || {};
   const link = safeLink(a.link);
@@ -103,7 +143,7 @@ function apply() {
       if (!n.endsWith('.html')) continue;
       const html = get(p), re = /<!--#announcement-->[\s\S]*?<!--\/#announcement-->/;
       if (!re.test(html)) { delete pending[p]; continue; }
-      const next = html.replace(re, '<!--#announcement-->' + bar + '<!--/#announcement-->');
+      const next = applyMenu(html.replace(re, '<!--#announcement-->' + bar + '<!--/#announcement-->'), menu);
       if (next !== html) { pending[p] = next; changed.add(p); } else if (!changed.has(p)) delete pending[p];
     }
   })('.');
@@ -113,5 +153,5 @@ function apply() {
   console.log('site content → ' + changed.size + ' page(s) changed' + (Object.keys(blocks).length ? '' : ' (nothing published)'));
 }
 
-module.exports = { apply, fileFor, esc, safeLink };
+module.exports = { apply, fileFor, esc, safeLink, menuParts, switchesStyle, applyMenu, HOME_SECTIONS };
 if (require.main === module) apply();

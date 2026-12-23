@@ -1,7 +1,7 @@
 name: Website content from the ENZO admin
 
 # What is published in the ENZO admin (Website section) reaches the pages here: the announcement bar,
-# the home page banner, and page titles and descriptions. Nothing is committed when nothing changed.
+# the home page banner, page titles and descriptions, the menu and home page sections. Nothing is committed when nothing changed.
 on:
   schedule:
     - cron: '*/15 * * * *'    # every 15 minutes

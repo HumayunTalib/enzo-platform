@@ -19,7 +19,9 @@ publish({
   hero: { kicker: 'Weaving since 1996', headline: 'Suiting fabric\nfrom Lahore & Faisalabad', lead: 'Bulk suiting.' },
   'meta:/about.html': { title: 'About "ENZO"', description: 'New description' },
   'meta:/products/yarn/': { title: 'Yarn title', description: '' },
-  'meta:/../secret': { title: 'should be ignored' }
+  'meta:/../secret': { title: 'should be ignored' },
+  menu: { items: [{ label: 'Fabrics & yarn', link: '/products/' }, { label: 'Hidden one', link: '/about.html', hidden: true }, { label: 'Bad', link: 'javascript:alert(1)' }, { label: 'Wholesale', link: '/international-buyers/' }], cta_text: 'Get prices', cta_link: '/quote/' },
+  switches: { hide: ['stock', 'model', 'not-a-section'] }
 });
 ok(/<title>About &quot;ENZO&quot;<\/title>/.test(read('about.html')), 'page title changed and escaped');
 ok(/og:description" content="New description"/.test(read('about.html')), 'social description changed too');
@@ -28,6 +30,14 @@ ok(read('index.html').includes('<span class="hx-l">Suiting fabric</span> <span c
 ok(read('index.html').includes('Weaving since 1996'), 'home small line');
 ok(read('journal/what-is-gsm.html').includes('Eid stock &lt;list&gt; is out <a href="/quote/"'), 'announcement on a journal page, escaped');
 ok(read('tools/gsm-calculator/index.html').includes('enzo-announce'), 'announcement on a deep page');
+ok(read('about.html').includes('<!--#menu-->\n      <a href="/products/">Fabrics &amp; yarn</a>\n      <a href="/international-buyers/">Wholesale</a>\n    <!--/#menu-->'), 'menu: shown items in order, escaped');
+ok(!read('about.html').includes('Hidden one') && !read('about.html').includes('javascript:'), 'menu: hidden items and unsafe links left out');
+ok(read('journal/what-is-gsm.html').includes('<!--#menu-cta--><a href="/quote/" class="btn btn-primary header-cta">Get prices</a><!--/#menu-cta-->'), 'header button on a journal page');
+ok(read('products/yarn/index.html').includes('<a href="/quote/" class="btn btn-primary btn-block">Get prices</a>'), 'phone menu has the button');
+ok(read('index.html').includes('<!--#home-switches--><style>#stock,#model{display:none!important}</style><!--/#home-switches-->'), 'home sections switched off, unknown ones ignored');
+publish({ menu: { items: [{ label: 'Fabrics', link: '/products/' }], cta_off: true, cta_text: 'x', cta_link: '/quote/' } });
+ok(read('about.html').includes('<!--#menu-cta--><!--/#menu-cta-->') && !/btn-block/.test(read('about.html').split('<!--#menu-mobile-->')[1].split('<!--/#menu-mobile-->')[0]), 'header button switched off on both menus');
+ok(read('index.html').includes('<!--#home-switches--><!--/#home-switches-->'), 'switches cleared');
 
 console.log('\nTurning everything off');
 publish({});
