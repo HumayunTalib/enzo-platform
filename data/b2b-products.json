@@ -127,11 +127,11 @@
     {
       "slug": "pv-suiting-fabrics",
       "name": "PV Suiting Fabric",
-      "short": "New PV 90:10 qualities from 25 December 2026. PV 85:15 finished lots in stock now.",
-      "h1": "PV Suiting Fabric: Polyester-Viscose, Available from 25 December 2026",
-      "title": "PV Suiting Fabric Manufacturer, Pakistan — 90:10 from 25 Dec",
-      "desc": "Polyester-viscose (PV 90:10) suiting fabric from ENZO Textiles, Lahore, available from 25 December 2026. Send your quantity now to book against the first lots.",
-      "intro": "New PV 90:10 qualities are available from 25 December 2026: send quantities now to book against the first lots, or order any PV construction to your specification. PV 85:15 finished lots are in stock today (see Finished Fabric Lots).",
+      "short": "PV 90:10 and PV 85:15 finished lots in stock now.",
+      "h1": "PV Suiting Fabric: Polyester-Viscose, in Stock in Lahore",
+      "title": "PV Suiting Fabric Manufacturer, Pakistan — 90:10 in Stock",
+      "desc": "Polyester-viscose (PV 90:10) suiting fabric from ENZO Textiles, Lahore, in stock now. Send your quantity for a price and the lot list.",
+      "intro": "New PV 90:10 qualities are in stock now: ask for the lot list, or order any PV construction to your specification. PV 85:15 finished lots are in stock today (see Finished Fabric Lots).",
       "spec": [
         [
           "Composition",
@@ -151,11 +151,11 @@
         ],
         [
           "Availability",
-          "From 25 December 2026"
+          "In stock now"
         ],
         [
           "Price",
-          "To be announced with the 25 December lots. Export buyers: USD price on request, FOB Karachi or EXW"
+          "On request, per lot and quantity. Export buyers: USD price on request, FOB Karachi or EXW"
         ],
         [
           "MOQ",
@@ -166,7 +166,7 @@
           "Men's unstitched suiting; uniform and formal-wear programmes"
         ]
       ],
-      "formCategory": "PV suiting (from 25 Dec 2026)",
+      "formCategory": "PV suiting (in stock)",
       "formComposition": "Polyester/Viscose (PV)",
       "photos": [
         "assets/products/pv-suiting/pv-teal.webp",
